@@ -1,0 +1,4002 @@
+[
+  {
+    "t": 1796581024674,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xf83852cebec5f777743de9d6425ba31bb8cec767f52656e27acfeeb59db13445",
+    "tx": "0x931b2d551489b05b29049b40e4db7891d8d2d0b7e518be192c79126899b2a37f",
+    "status": "success"
+  },
+  {
+    "t": 1796584562448,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x393f0cbcf83c6278e31e9f93b53677ad58a51893d7611fda8dc058046c17c68d",
+    "tx": "0x4929362839cf1e956c1a67d14b131c067602ed9d407152f30a3d968de8c6c917",
+    "status": "success"
+  },
+  {
+    "t": 1796588225595,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x17f6bdf8cfef4e0397d69c219d07b92a42f907bd3010b9e407c4a890bcc532f8",
+    "tx": "0x23999cec1691f36671e1f24f18e81267c403ebf9ba959ae4fc297540b1ee8cef",
+    "status": "success"
+  },
+  {
+    "t": 1796591824586,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x4c23c5c5fe2d0a72bb957e871ef5f8fcd20fdd8a70de355d2ff574858ec4888b",
+    "tx": "0xc3c41ffeed2178523784d6f36c0c4c6c602c8c28249320fd5e068695b7355ea2",
+    "status": "success"
+  },
+  {
+    "t": 1796595422641,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x121628935cd3877076985e6aa715692fd342d898f94e318d6429fe9587960451",
+    "tx": "0xe944997059d68e53f087a64470ae2aaa301da1d94281244088b92b7000e5dda2",
+    "status": "success"
+  },
+  {
+    "t": 1796597822585,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x81ee2d8794188c5d757470bca399a1d0df5fd2591604815d2bea0b6259eeaa7d",
+    "tx": "0x06b33e29f9f4d75f4ce31f90722008ca183b32d727000d8b01ea3a000c578bc5",
+    "status": "success"
+  },
+  {
+    "t": 1796601423668,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x3c3a0f06a5a17cf7f4d515f4786f52da29b02faf998650eb96555c915ab6ec89",
+    "tx": "0x9797fb5ec5269315ece5b66d167ab5266fcd3c94ae8c2c4cf777b595167804d7",
+    "status": "success"
+  },
+  {
+    "t": 1796605025267,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x04729a58684b4f93cba71a32236a1a028914a9d31f71108f29fad3a50e77238b",
+    "tx": "0xf0f88954d1ea9066272ea2320f744ea05860d45fa7c955e59c0b432f3c14edd1",
+    "status": "success"
+  },
+  {
+    "t": 1796608623543,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x7758b5e4b6049afa8b448defeaf4f5e275f70a9890841059231108017ca0c425",
+    "tx": "0x9f1f66905fec15ed2f58d87bb6d1d42917fb2378e7842c0e19fc3be3dc4242da",
+    "status": "success"
+  },
+  {
+    "t": 1796612222911,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xdcccf0f38d03ecc12e23fe4e2ee35eace869b1db3e7141d87e67a47b49888ac3",
+    "tx": "0xccc9728b746707a1a3e4c8db5ccbfed6b2699c80b0de3454b46cf6823abdc7e0",
+    "status": "success"
+  },
+  {
+    "t": 1796615823037,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xb93543f89223e51b28828b59096907ed2af3a36dd227af86fe9854ef5a26b0d9",
+    "tx": "0xec5cf0fcb36d7224e5a353f6ca1ddf18c432ac3b206776fda3e95b3f5f023462",
+    "status": "success"
+  },
+  {
+    "t": 1796618287972,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xe93c5a1083198549d3a45e6c2c644546a93b88917fd3eb0263b91520bcef110e",
+    "tx": "0xc116883c6dfc8618b461b350bf39d600a6c0afd1e3fcc95fcc27753ccfc5fea6",
+    "status": "success"
+  },
+  {
+    "t": 1796621887344,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x1e12166f5484a7b6bdd3222ffc334abd4d5bc3d2369454a786aa52e89841c981",
+    "tx": "0xa3c81c3529c4a7e5430b5cba65f8d37532fdd164230b24258028b5303c50bf57",
+    "status": "success"
+  },
+  {
+    "t": 1796625485649,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x6ebf387a9b74ccdc278189d58081e21e3c18e01d3456de6ccae731261ac81492",
+    "tx": "0xf312790fb0876a06fbb2c24acfcdbf3fc33be42996e7263d27ff3883d2a5463b",
+    "status": "success"
+  },
+  {
+    "t": 1796629085796,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x3294b6920e26f9838049e514afdd37f6ee4f63eab6e2cde206ef6b3b3d23f73f",
+    "tx": "0x74895f7872dc17f532678d811fff00988ab782af4abc8e2e17f8e25d2905a7bf",
+    "status": "success"
+  },
+  {
+    "t": 1796632686038,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x437444da3ca1dbda8ec741ac647b290b47239ef747e4d71a0cf01891a60f8cfd",
+    "tx": "0x1d54f41ae928b041ff6123486a435adf242cd3d29cb32c027619819b2460ecc6",
+    "status": "success"
+  },
+  {
+    "t": 1796636285840,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x81b32f23ec05ab37d593f22f3dc57f0184b0bb7d2222f76f1c03fb3647c37c93",
+    "tx": "0xb5ee7b23ac23d046b03ce265361861892a24dc8dba1a2cd9880377f3fbf249d4",
+    "status": "success"
+  },
+  {
+    "t": 1796638684757,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xee1b7d45bd000785be49541b3b165bec3af6bbe072f58803980aac78243a0ad8",
+    "tx": "0xf8893afabfaed3ed538b43b53e537940cb27b8ba954ca70c2e0e0002330e53ff",
+    "status": "success"
+  },
+  {
+    "t": 1796642285169,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x232d1ca7ca3e0153753f334a9535b71002e710f9900d3601012ac20e2a22ba13",
+    "tx": "0x8a04e6691ae6f9e1a4c10d7317fc67e59d0b7d2916a3f5cc771dce8fe0536e11",
+    "status": "success"
+  },
+  {
+    "t": 1796645882939,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x55c7059915d90a80e48223feb2b97b04338a381f83c75bfd5606934be4777f84",
+    "tx": "0x452f9798bbacd4848d57d61f529b8b7857bc4bc35cbdba1aa004549052d439b7",
+    "status": "success"
+  },
+  {
+    "t": 1796649483075,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x11afcf5080a18783906fe35ada4b9129a93ce6f2606b337839273381505d5761",
+    "tx": "0xc6567ea7b6b45e7e6b24a13c3d680ec30cabbaf5e15c1141e76d349ac67d8609",
+    "status": "success"
+  },
+  {
+    "t": 1796653083212,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x0f14e59e58876bb61636bcdf55f7915825e741f90605360d086ef1eef426d7b1",
+    "tx": "0x135cb0b70ea7362645566e0ba88751c255852888e94a987c50185028c9d1576e",
+    "status": "success"
+  },
+  {
+    "t": 1796656683390,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x6acde62bad359e3f7e938e2ff0ea57d57955e4231a14baf66f22c7a2f1a60d48",
+    "tx": "0xe49ca1ceeb83cef93e426ab11bb0683ad4a6025a9802f5b23ef7ff3ed58dd94b",
+    "status": "success"
+  },
+  {
+    "t": 1796659142755,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xa2abd2bf9de1225a0fd3db0d6b9704fc4f437a6cd3f507fe3f5b4fe703ac1f48",
+    "tx": "0xdb42d913a14a26689a98e22103ac260fa0ecb0f3ef3f7dd75161dcf92a7d81a9",
+    "status": "success"
+  },
+  {
+    "t": 1796662743728,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x483beb038cbac892c341c76732da40374f86666f544c70ac86fb7bacfee57d09",
+    "tx": "0x03017abc34bbba9087b9b99d2c36e121acb24ed25f90d83fd26850599de35afa",
+    "status": "success"
+  },
+  {
+    "t": 1796666343887,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xc4558729a4fc6ce37b110d5731baac722b82fd87e7f883a0c6ce82c443b0f420",
+    "tx": "0x177c4b8b2e8cc46f8a77ce3d1e3c89ea77564198e1d5cb76cae5431079bb368b",
+    "status": "success"
+  },
+  {
+    "t": 1796669943348,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x046e00f96848fa80b0143ac9415bf05ac31aa943421edfba722ba47fbdc9885e",
+    "tx": "0x6f3ce37eb9645194f41b73044a7d9f291d7fffbb66cd31ba54cba9216ffb6eae",
+    "status": "success"
+  },
+  {
+    "t": 1796673542884,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x3e63b93a90978e3c2f119b34a927eeed84e47f33c22c9d795b1eec91c3e27922",
+    "tx": "0x4eacc681608b25508e56d9ad448cb34fa065d95135cd123e1b417066e28861bd",
+    "status": "success"
+  },
+  {
+    "t": 1796677147485,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x4b44d0f10e5661c8d998634d66c0fa663fc51f6b1a316255e2daf2cb6f57274a",
+    "tx": "0xd99ff328c17bbbc9ddb7a7824b15e3bf75fddd9b2b3d342089c707ff557f3956",
+    "status": "success"
+  },
+  {
+    "t": 1796679545233,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xef3738724dc5208354e3e4d4387899a62663bf7a9c3179c9ebc4c432c198181c",
+    "tx": "0x0279bfc5b8431cb67a3af6cbd957ac109dae5919136ca928d478891524750638",
+    "status": "success"
+  },
+  {
+    "t": 1796683145518,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x44a68d5e3379fb0673f3a0ea5f7c92553ccb52b3bf650e92305d178c938cbf50",
+    "tx": "0x6be14adca706ced6d04d9e961deb3ed079d746cc74292a379803ee9dbfb6f28c",
+    "status": "success"
+  },
+  {
+    "t": 1796686743368,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xf210383b32bc8c7f0b6325df79d7778d1ced28621c440445ce79e90cbbf93a41",
+    "tx": "0xe8a0eadbe79014e511587899312aea73c1253443a7fb5c9efc1f03d3caceec3b",
+    "status": "success"
+  },
+  {
+    "t": 1796690345781,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xea448ceb0fa37f9bd828200b5c65a03d5c72961434ab0c04adeecdb025379352",
+    "tx": "0x9ac8427d33a596f1e588deab67ad6a3b98c0d49f744336aafd1a46b828f00ad7",
+    "status": "success"
+  },
+  {
+    "t": 1796693946601,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x176fb75e73ad2698d1d2c78fd6cfca102331da72c0d2d73eb8cf3a247cbd2c32",
+    "tx": "0x8de3ed4072de9eff182ac880c799868f645a9422ecc19e15a765e609f4115d42",
+    "status": "success"
+  },
+  {
+    "t": 1796697543169,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x26c21cc4da462a12a7ab577da5136b27ff0027c3027be0e65eef6282809ef96d",
+    "tx": "0xcf48e8e243f3fbfe294d77ea7bd057ae078a53974ada0491408dc35e1851bc48",
+    "status": "success"
+  },
+  {
+    "t": 1796699946346,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xe96683ff29d4a1a9b960f0e007477189735283a217d395ef3f5fd874cbc11c54",
+    "tx": "0x8f89e107fa0414dd91ee60eb93a13cc316557b8bd67a2366f54a4ef18bc58d5f",
+    "status": "success"
+  },
+  {
+    "t": 1796703544755,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xc098287a3f87b034d9c7f86a2675b0824fb5993ee7d4055b567e89cf399a234a",
+    "tx": "0xc9982804b7acea50910700bb9cc5cd77e358217d3f83b0f3bb26e00a87685977",
+    "status": "success"
+  },
+  {
+    "t": 1796707145832,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xbce7333f86f6696c4b559a3e3c8f2aec0e5437e16b0a4e3ce0e2ce3583c69270",
+    "tx": "0x53cb320ed665716caf3093f98ce0d6612dee7e647c37aec6eaabd2168f38ea42",
+    "status": "success"
+  },
+  {
+    "t": 1796710747641,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xca422e216d5368380802273d7ed52992063055787939aaf89961ebcc048ddc4d",
+    "tx": "0xd6566bb3eacf73e304707c3ea6c1c68664bcc790dce095ec97b51b6bdf8996cd",
+    "status": "success"
+  },
+  {
+    "t": 1796714347596,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x415441e24b9f306781b5cf63c792b0bcafc22dceef706b8cf33ded4de5a41303",
+    "tx": "0x309f291079d98c9b3fc29a46d13417badc1fc55807d542db8cb2e8a82d20b097",
+    "status": "success"
+  },
+  {
+    "t": 1796717944361,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x6597a7830a44c016463f12d73fced411ff0c0e67768fb8d15a6c3c8fd7f56db1",
+    "tx": "0x34ec3fd0b0e38f2465c7a9f6ece4e8ec5cbb4296c2279f608dca0456ed0bc025",
+    "status": "success"
+  },
+  {
+    "t": 1796720404302,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x9c1041b29e934efe71d4de36b969c73e90fabde9e72c4ee05c91997021dd1300",
+    "tx": "0xb50dc810b1258d162651ff1373a989d19194904d70a590cfb225d6790465fb4a",
+    "status": "success"
+  },
+  {
+    "t": 1796724009599,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x1959916945f986de6636fc81608ecfea8e2e085870635cac7e03ce66eda29cd7",
+    "tx": "0xc180c5a1a83aa9033fe650172b02402bf10ba4c1ed65fddb7522752d9ac6a261",
+    "status": "success"
+  },
+  {
+    "t": 1796727604844,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xaae68aaacfb9f0528ca7169dfdbdc0d4ffe13ee6b85e69ca15cb2bd76278a6be",
+    "tx": "0x6784b67d81a6b81d57ab4910d5abc39d9006b81125ab38531205f22b5967ee66",
+    "status": "success"
+  },
+  {
+    "t": 1796731203626,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x5cc132940c73ee0110457d1ae5115a3f9f5217d2273d77fae568215093e61fb7",
+    "tx": "0xf6bb20608b16a91a9d16d2e309f33d163fbb315e0fc547fcaeeeda698eedec93",
+    "status": "success"
+  },
+  {
+    "t": 1796734803220,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x77860d91755a774fd45c00e51f80817a20e422b596de098c8b27b89eb1f4914f",
+    "tx": "0xf05a3e995e7ba6e2bccb02d44fc21d6e019d2a8550c2f342859d61aafceeda1b",
+    "status": "success"
+  },
+  {
+    "t": 1796738404376,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xd9cd027aeb4550f17df3c5973238c8a594a6c4626f0ec09aa30c520aa5f547f4",
+    "tx": "0x3d4a33e24a47a295c620446e3fba486aa55b7ef214332ba6b9d350ff8381cf40",
+    "status": "success"
+  },
+  {
+    "t": 1796740803843,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x9a10aefdb42fbaf83092bcdef8cf59fe86a08892a15632a966caedf10a946f39",
+    "tx": "0x396b20f2e7795012d1cce09fd856bcc808190a85cedfb50d15916406153f2188",
+    "status": "success"
+  },
+  {
+    "t": 1796744402983,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x5b9a7637b47be4e7a312d1bfa025124f360a0f6c831fddbd84e9bc4e9cea2a9c",
+    "tx": "0xa1a5b12b324aa8e95f585d372ee03b903458dfd4bff9bdff028d4044d5e1857c",
+    "status": "success"
+  },
+  {
+    "t": 1796748003514,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xd170be373ac53abc38f069c9c942e16bef43e8c9d21be39a9af99456ee51a1a4",
+    "tx": "0x6d68d0e4b2c4111f558651374856a1b9ecb1812d3f9dc7556aaad05fd4649103",
+    "status": "success"
+  },
+  {
+    "t": 1796751604540,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xd79e62b0caeb727282026b1dbcce9116845713de1c7f5039dd7269a2a0cb754e",
+    "tx": "0x46ee6f8a6e6111dd02707ceafdf4e9f362ff66c749c912331d255265217db1c7",
+    "status": "success"
+  },
+  {
+    "t": 1796755203037,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x8d9bbfd979430678d8baf93ecbd4394e8f546a3b3316d5c2bb98058b7bb4abcd",
+    "tx": "0x093f1803a2fa4baf68ab9de9b4fd6ec6b56b9df0d8fa0110fa6afd63683b3856",
+    "status": "success"
+  },
+  {
+    "t": 1796758806044,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x5c3db72f07aedeb8d19bf37883b83094c3c5bfb32abc990d4fdcb04e60f62a9d",
+    "tx": "0x7d5c86541a9cd5cd3164484a485ad295890079a3678193c84530b76654bd0502",
+    "status": "success"
+  },
+  {
+    "t": 1796761205929,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x44f02b03634ed723b1281e3827834b4fc8e539d2884364af91a173cb89b177b5",
+    "tx": "0x9d41c2c353d87923c75c88ce95d9d989fe5649dc591f31f9eac89cae8e65969e",
+    "status": "success"
+  },
+  {
+    "t": 1796764805024,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x895934c0d35d8a7493a780f5386d60dab137bc9cdb023a70b8de3259c9c72fba",
+    "tx": "0x8ba73aaa50de712aa82c6785f4e155c711d9e2f9cc56c6a71863d5d0bad6fb2f",
+    "status": "success"
+  },
+  {
+    "t": 1796768406430,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xba7074b99471bdc16f433f57eac0f6b0c9c064bb3dddb93706588423d0060e52",
+    "tx": "0x574f2db6426dab76df3ca012c487a1da98d21efa55669328c3c37b74f5f360de",
+    "status": "success"
+  },
+  {
+    "t": 1796772004454,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x5a99a0552454f899963e7997c74376726145852aaca7c8de33d622341ee9526f",
+    "tx": "0xef084bf4afd683bca5ed84d79543ec263047ab75bd1a6168289c8ef219a98d3f",
+    "status": "success"
+  },
+  {
+    "t": 1796775605728,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xd8d8110990a89a85f5f61ea9d81d31b9edd96ebe3bfedbb0e90ef2bc601a1410",
+    "tx": "0x21e9ab2d607b355c82b7da387cdcf9efb8d627315e4001b5bbd58c3f48f98c82",
+    "status": "success"
+  },
+  {
+    "t": 1796779205583,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x7b9da94e436fbaa58e7c74bf342b277c01aa549711f83b2673d0473cbf38c737",
+    "tx": "0xf1e1a395035df3560987e7015691bec22281c34350915a7bb1de29291d7dba3f",
+    "status": "success"
+  },
+  {
+    "t": 1796781663687,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xc274a88fe0d630c79bb6c402a55843d9352ea9d246f978f6f5954c14336d8c15",
+    "tx": "0x961765eb9fd1af28560179e5d1b3e454fd463211b34d76e598e2082b46908bfb",
+    "status": "success"
+  },
+  {
+    "t": 1796785263387,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xccedbec1cb8a647ea694418523ef21e7ee30f60a47f939f88372dc9e52aebae6",
+    "tx": "0x092101d11e620d9c52cbd4a650aa37f2065593e718720759b9255f2219e9009e",
+    "status": "success"
+  },
+  {
+    "t": 1796788863147,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xeec3ea07473728038eeb0ab28696ad3d4f5a6a5c75787efca162c4e60dc50d64",
+    "tx": "0xe4b49f183d93cf25e3b778563c2fba49f678e3847a8d53dca85ecebb4a6a6307",
+    "status": "success"
+  },
+  {
+    "t": 1796792464810,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x10d3d1bf48ac6278cdaac5bb154345521eca8f8604facdb0978a7ce88d65d00b",
+    "tx": "0x991966a1046e561e0f8b3414d9659517895607247ade5dfa4a506d0b926c3799",
+    "status": "success"
+  },
+  {
+    "t": 1796796064618,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x2e148318208d5146e74a79202bbde1b1bb847c675ef65057b28a87aea07a73a3",
+    "tx": "0x231a94653db0cc6c171b657dcddb9cb15a19c116ffd3f22daa3a0190cc1b9ac9",
+    "status": "success"
+  },
+  {
+    "t": 1796799663607,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x5ac89bdeef0879ca13219a49abf13f1d439c4558ead42e459fafe9d488989329",
+    "tx": "0x65efa2193090f075f859267d759d69e6ab746cedf4919f0304e50567bf1afa28",
+    "status": "success"
+  },
+  {
+    "t": 1796802066335,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x92e4b6666c3aa3264589579cb45e22993eab7568c9044fe6aa6dc454be961802",
+    "tx": "0x7706f4ac0bbca21df4a02321381c6c539f1aaae26dc08ebfedd5234a9fd1e289",
+    "status": "success"
+  },
+  {
+    "t": 1796805666612,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x6433a06bfb968158386294958f96ee0757ef842adc1aa238a8bb536e2d981626",
+    "tx": "0x9b319210a9983ef6e87e82f98b23b9f6be3d8830c614ac6a09460bad61c8b226",
+    "status": "success"
+  },
+  {
+    "t": 1796809269191,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x3301610481c1fe48c0cde55674e7173d010f5824712c6ecd629c7f8472fd66a8",
+    "tx": "0x0a72e46603d96ffc9230e7eb891de7d316421e24e0adeaab63deb28946b0777c",
+    "status": "success"
+  },
+  {
+    "t": 1796812865929,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xeeafaa4029774fe6a763fa915da31a5b7607e6ce5a9ffbc015f54a31a1c903f7",
+    "tx": "0x4a0dbd760de817ddcfc18311d2fa61128b72aa2c920d3160af4a857035bc69cc",
+    "status": "success"
+  },
+  {
+    "t": 1796816466597,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x470405351f59d612f082e794a83aa477b5d76b78203466239921c82455b12577",
+    "tx": "0x0e3c61deeba3c42b12472b4764f53ff6fc9209c2aa008751b2b7d9a56a8d0d0a",
+    "status": "success"
+  },
+  {
+    "t": 1796820066786,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x0eaf3cd48fc15d60ac23399ddce59fa9af94246ad490b3e693e7b81c45bee8c4",
+    "tx": "0x4aa75bdb4bb0ec4a0fcb0e959d1bdbf33bde25626f4db4eb1729ae7a8cbc9333",
+    "status": "success"
+  },
+  {
+    "t": 1796822524665,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x2244eec5f8612aadb950864907597fadb1ae915a7fb3873c9519808962069417",
+    "tx": "0x8150c7678c716b80eb04270c0b9c4429ce10d23f8b53993aa5a94a2a02e97fbb",
+    "status": "success"
+  },
+  {
+    "t": 1796826122916,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xbe89f38113a9f64866d6631d6a01a534bd0e9adf089b3e041349100672f29194",
+    "tx": "0x5722811a420de11bbf0dae9156bb405990f48fd4f25b27f601982d4c54d8bcd2",
+    "status": "success"
+  },
+  {
+    "t": 1796829723515,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x6fcbcda5e36300835b04dd18e4e9dfa4923a2e0c103236d54df423a99949dc24",
+    "tx": "0x06724d498624dbbf4ec185cc12fe872c35bd0832c02dd581a0c07e895aa4ca1c",
+    "status": "success"
+  },
+  {
+    "t": 1796833322692,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x8739f42fe0a5dbd5afc00fa4450f766d2c6273d0ff4495f00f7375584d0b4260",
+    "tx": "0xa24a8dcb28db6480550dd4859a3ea5ba3484c51b8aee7d133229c02c7262532b",
+    "status": "success"
+  },
+  {
+    "t": 1796836922631,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x54b929492d6b51b846fffb8bf57830fbcd879c791abf9b0a0e17b195b72bad0c",
+    "tx": "0x668da03ab3067989cead5e9e54605a2dd531ed3ff56884b9a41793cbeeaa36b8",
+    "status": "success"
+  },
+  {
+    "t": 1796840524783,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x098534fbcb57270700937ae34f7075fd684428127e7fa029276243fc94532863",
+    "tx": "0xf983c27623e86bc25087f840d67caf82c50086c764e30ec54b379d4ab4853669",
+    "status": "success"
+  },
+  {
+    "t": 1796842922649,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x3c764dce9e2509ca05b44ad2080c0f5999de2f51bd873c4d3c1d354227b57fcf",
+    "tx": "0x24feb6d7cb9bc77441fc0868b8deb442b9cf19ca40adf937e2a3a016761cc07b",
+    "status": "success"
+  },
+  {
+    "t": 1796846585525,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xae716776fb43ef28d5f82a17ff5017551b43a234cac84a77e80a7a82d7f37a73",
+    "tx": "0x4dc08b6732a67f2a7f6540c33f7f32990c5674d358ea94a53a35ebab326bfb8e",
+    "status": "success"
+  },
+  {
+    "t": 1796850124336,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0x4f6a85ce1c70df7f0e975294f3692a149efda9eea08d16cf42b315beebb564f9",
+    "tx": "0xbc81b958742473c5e583984974361136a0be50fd3a517c1ba3a09740aa648cdf",
+    "status": "success"
+  },
+  {
+    "t": 1796853785554,
+    "deployedValue": 1017.6085,
+    "paperReturn": 1.0352173338044075,
+    "snapshotHash": "0xc45b588f78ecb9cceb8f50930f38411841ef71c6a49f887bdd40e9411a51fa08",
+    "tx": "0xb31474518db15ba063fcbca378206f2623e3a62b29bfba8c5921501c7d7a0ae1",
+    "status": "success"
+  },
+  {
+    "t": 1796857386050,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x3d86597ef5e78c2f4f0b74a694336bb7947c2c91a6472e5dbce3339ed0088300",
+    "tx": "0xc01de103cc9977ac64830e401ee03920b7dc4082d17c6f97c7cc8f765ef13eb7",
+    "status": "success"
+  },
+  {
+    "t": 1796860923806,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x87f8d5f375d8acc65a76a4b21842fb37000db1c40aa3419a81c5af2d4d252ff5",
+    "tx": "0x5b646a98c89822eaa293770f4c26f427959e34cb7d08e989275ba98288ac0c92",
+    "status": "success"
+  },
+  {
+    "t": 1796863387143,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb6aa246cd7dfdc4fb991e3c8fe727b234f3740743059d016c3a71fa3156b89d1",
+    "tx": "0x1a53ff2fc366295906e7e1462f6244408972d6946b89f1cfd6aa29f18e3fb465",
+    "status": "success"
+  },
+  {
+    "t": 1796866984318,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x2b010081acf2338e69ea9682f6bbd3162322a2a14024305e85b2c8842d980189",
+    "tx": "0x4d89ffe3b0257541632dd4cb22925a1550d769890c821f334a24e86845a0bd0e",
+    "status": "success"
+  },
+  {
+    "t": 1796870583514,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x35ab8d556920d5053f434c15b75409527c1e1912af7fbf5ef9eb9d2b548a724b",
+    "tx": "0xfc81fb911985f61ac9c763a31fdc98cccd546efe8a88e36ce7355bdf09e4ae67",
+    "status": "success"
+  },
+  {
+    "t": 1796874182769,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xfa5fab0bfa52ecee39000b8a13bf298ee6b49cef7b0288b7979185e625edb1f4",
+    "tx": "0x56a6cfe7c6d66acd25f274e147fce2ca58411854c4d0ff24375e9a85acd6930f",
+    "status": "success"
+  },
+  {
+    "t": 1796877783550,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7433d079cc93e2252751b1d3d8c5e4cb819959ed588b4d8008dc3eed1865bc20",
+    "tx": "0xe5273401c387078596eb234902564c771fa06b6523969a1cb3b1649762eb6114",
+    "status": "success"
+  },
+  {
+    "t": 1796881383596,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x41b15110a8fe29be16f1b2b3a6024b96c909cfe685b39fac7515af5517f0b278",
+    "tx": "0xa0e0e619ecfd49926e12c4f159c1d91fda7b7d157fc699e7550b8c7206079a4c",
+    "status": "success"
+  },
+  {
+    "t": 1796883784113,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x72736547b0e34d657ba27548c86bcd61641a97143b0674e059c3f92a0691f63c",
+    "tx": "0xc492d07eaba91f7c832b380ec1ac68177f968e81068071f830c29d668489b6ab",
+    "status": "success"
+  },
+  {
+    "t": 1796887382873,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf239f0f6868bc2645924a975c6c7c1e8edc6f94a264b19fc4f8e37dd9ea39c6a",
+    "tx": "0x12817adc71815b685202432b0259242e63208369d1a4f5d173f53a894acd6562",
+    "status": "success"
+  },
+  {
+    "t": 1796890983331,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x92972de95c80a1ee5beafb4ea7ed0f935811589758f664e6217f545c5e0818ad",
+    "tx": "0x63183baa2e37d84825d58bd0bf4ae20f4b4c6f0e10b0d54065a6f475140deb57",
+    "status": "success"
+  },
+  {
+    "t": 1796894588291,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x2be95620e7f5ae1855edd192906e58909b8a9f003836d1c52f9fa8d79a10d0d2",
+    "tx": "0x35db645d558a3aafb8bb2c3f3bbba266c13064684a5be7ac414f7accd1967b28",
+    "status": "success"
+  },
+  {
+    "t": 1796898183013,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x49f99de5abb03a1f06ef2389b4da21c19d1cf65b5a54625449e7769bc06571ca",
+    "tx": "0x4a23e23305fd3e707286188640baac060b5d773924b2337d81b85c2086322bcc",
+    "status": "success"
+  },
+  {
+    "t": 1796901783693,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xdf698b5d80fca2c7729e8d43849a4fe17cd2487e23d0aed038b1638f09d17e3b",
+    "tx": "0xcc0ea43f00406a27a6b8ba07f006d119d84f90dcc1e2f9a873ac3b613c89ee99",
+    "status": "success"
+  },
+  {
+    "t": 1796904243240,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xd431f0b20657e1b77e0dc4b7c7d0e2380c0582daa77b8830edf1911da2a4a603",
+    "tx": "0x7b4baa3478109a2eb4be8c88fdc876de036853e69d28e6854863e4749d262ad3",
+    "status": "success"
+  },
+  {
+    "t": 1796907844063,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf35b970e9f05de7a95244fce20723b76f1467ce6e909b711ff801e0a51488f09",
+    "tx": "0x0fb7999904b799bc0643bb85525a4e6a14b381f000f2cbc4a6c6d9d6984d1da7",
+    "status": "success"
+  },
+  {
+    "t": 1796911444571,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7bd5ded041c2bd2bd0c95024ac88fab1559eefa1e9a61e60af8fc728c9b45977",
+    "tx": "0x03ea7d938c0dd7115b2daffe7bac6211cd401e8153113c4e500d34b1c67d9f11",
+    "status": "success"
+  },
+  {
+    "t": 1796915043633,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xdd6e9f4fe53045d1700a948fc234a493343dfd36cc4f58b7afbbd0c24cef7711",
+    "tx": "0x3fd66f1c15b4e7d863007a1a5cbf5d18da2f7bacfb64053eaeb486928dd2f3ba",
+    "status": "success"
+  },
+  {
+    "t": 1796918585589,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x32a304914924ecf6b474879e7a5f2cf3b663d397c289886fd2d08d26301dbdf0",
+    "tx": "0xb228b2ebdf26dc8a125d2e9e111f9c29123f79e05057d62899e9c4e365208286",
+    "status": "success"
+  },
+  {
+    "t": 1796922245700,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xaba023e67b7bc8cdc7de24596747fad268e11dc95a695164051fe6fc24d7eec3",
+    "tx": "0xa06bbf39345016fa98af295f375c63c4f54459ed2781551448fc02060a29d6cc",
+    "status": "success"
+  },
+  {
+    "t": 1796924642789,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x32a6cf81f4c3a61af2161b5c8222d99cd75a656c0cb29bf032f2c966c5aaf649",
+    "tx": "0x10e5a7577519851c9d709fb98207c6ca2b47d9f40fc9f5956f209c4ca15d484f",
+    "status": "success"
+  },
+  {
+    "t": 1796928244855,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x33907cc278a1b95201a211bc912f97d6e67fda71fcb84712805ea6d106c3ee68",
+    "tx": "0x4be22984c27767b61021bea94b5d1a30e23ea32930f9e47be5513173a0ebf9d0",
+    "status": "success"
+  },
+  {
+    "t": 1796931845013,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb0a76db394fd1a50ac5719b212b7a5d045ebb88f9c62d5cb952c79ecdae63eb3",
+    "tx": "0x8ff2ab3bee5d05270c1d5f0843c6d832c4306041ab25d6a71f6094626b0f4732",
+    "status": "success"
+  },
+  {
+    "t": 1796935443564,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf8bcd5b752b649340c57ddc47e8fc3fd82408e8049d8119b40b70281b0c9b15c",
+    "tx": "0x6e81c42ab424b6999dfc5ba021a3442bb5e6e8ea62b4ba2f5bfd7417d578b0f1",
+    "status": "success"
+  },
+  {
+    "t": 1796939043600,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x59ff2a08c1c714d31dbab35c2a0c33cdec6f3c8254b0c1e77afae48215e066b9",
+    "tx": "0x3a8d278bad44dac105944202714143722e3a91746e3469ca4e9cc2ae9cf1beee",
+    "status": "success"
+  },
+  {
+    "t": 1796942642952,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc92902b103afcdbf3d1d57d1f272a9c6e6c93729eb2216cceeb00bb9f89359a4",
+    "tx": "0x9e558b8c56166f296d657eabbefa4561157171d1b53b6312ad1fa7ad6da897cf",
+    "status": "success"
+  },
+  {
+    "t": 1796945044004,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7bfaf20f61b9d0f0fb75cc9e51bb56a5aa9804f784379c5333017fc4565d6755",
+    "tx": "0xc65b111c3d7d901b72d9c64e9ad177b3c020ee0251f702661a4c09a016f295c5",
+    "status": "success"
+  },
+  {
+    "t": 1796948645092,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xbc7ada510fd5b585001f47256cb6815c50316a40e811f776028514c1b73a25a3",
+    "tx": "0x5734904c6ce3929a0b5ae0797941150f0581232d442d5d35b5ae779dcf7b026b",
+    "status": "success"
+  },
+  {
+    "t": 1796952246559,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x0d093ace0b2b7abb70da4cffe59bc60bd26cc89bec3bb855e55e2772bb42b802",
+    "tx": "0x63007ef04c72af3793b9c03a9a818f03bd051ffc7fc6ef198952084844bd7181",
+    "status": "success"
+  },
+  {
+    "t": 1796955843267,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x1bd769e0bc07fb2e6b3cb47610a761dfa2dd152db7447bcc90ca2e8532f08781",
+    "tx": "0x8cf04d9c2f9f9ee13e9512bddd09abeb91841165a6f6229f5cfb38282513fd6d",
+    "status": "success"
+  },
+  {
+    "t": 1796959443491,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa8f94e5fa02357dea55d7cb5b98d383d06915b68b0213c0e764c4e995920206a",
+    "tx": "0x5bd1770fad4b08405191c09f07e8cddd5bf369f7c8cbdddf44d663a00712ed95",
+    "status": "success"
+  },
+  {
+    "t": 1796963048635,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x0c0a43996557a52a6017b65a3d2361cdb34ee39a29f8ec3eabdf7bb7c4511430",
+    "tx": "0xb13328ec943102cf5082885152e9c263b2f73895b9c08907b0351579dd71b0a2",
+    "status": "success"
+  },
+  {
+    "t": 1796965504412,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8b8bbc35bbd56a2881e53c71a216a0e52459c98036b8eb4f0c11279dbd6d98cb",
+    "tx": "0x903f3eb885f3efe289f89785e5c2b76eb314f616438167caa54eacbc909b2499",
+    "status": "success"
+  },
+  {
+    "t": 1796969104617,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x91c373a45704b60d3a517e497867555865f936c446cb7747526ee116ccd9dfd4",
+    "tx": "0x3c94a0b8e244a25cc222dd5d4ddcb73cad62b1ac120d93412462ba2e41bdca2f",
+    "status": "success"
+  },
+  {
+    "t": 1796972644516,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x36d83f2e5796ac8761a966ff46487051d326d2c038b3a446207980270a8b3112",
+    "tx": "0xa30cfcfd8fd813c8830a0b9c732e17f6f7a4a025a56463fc20239dc3c18a88ef",
+    "status": "success"
+  },
+  {
+    "t": 1796976245163,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x48b77f43143c432364e55f024ddb45f0a3e5cffef07adffb139582a3dd9ac39d",
+    "tx": "0x3310d2728948ff0b73345e712c242a56ff0d98cd131ef3c34f536a4a070c7b14",
+    "status": "success"
+  },
+  {
+    "t": 1796979905744,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6d3cded9a10de18dfc0b2b2793a097ac6f1fef8c89b7f64e22c1498a24bab059",
+    "tx": "0x0d3291fe2910ae68a9b679757c099eeab1ffaa417ce713f0a664fc24a1bc43f8",
+    "status": "success"
+  },
+  {
+    "t": 1796983503091,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xd784150f796ec65c0562d6632e2f91f37f2c6e0c161ee5ce5adbe62d31d3f8f8",
+    "tx": "0x76e0c5f09362a1e3c212fd489b2e1df1e4208807b860df71510a0b2c29c69847",
+    "status": "success"
+  },
+  {
+    "t": 1796985904758,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x2417c19dfaeecfef6e0f908bb41d5ac85a1c429ffba179224a36d72a4eb73a42",
+    "tx": "0x15b64afa6b90606b4a85d0db5039c61ace753ae5387a20eec8863abcfdbe0500",
+    "status": "success"
+  },
+  {
+    "t": 1796989504385,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x3c7fb73a843bd4021204b819b08523d3a56b02d2f672b3ef4488385c0cacd148",
+    "tx": "0xcd5eafe65e3bcacd90258ad12afcb65a9c8c62e04d4411c760e0ae3cd131d068",
+    "status": "success"
+  },
+  {
+    "t": 1796993103915,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x330bbe0635bc74ef58478e1ecb23846049a9112201230d1c594a0a6e279ed1b3",
+    "tx": "0x3c6336833d10eafa7c88c1348f118f82fea3313eb8696be6a61d985d75166d33",
+    "status": "success"
+  },
+  {
+    "t": 1796996704601,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa72916b9b3ead77aec7cbd77178bb2093ed1205cbc54b45c904298a30931dd11",
+    "tx": "0xa06b0cf277a39c396f7061e92e72960b2a979d7245a84ff4ab78c94947dc1d08",
+    "status": "success"
+  },
+  {
+    "t": 1797000303617,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xeafde7f45d79ab6108eb3684f3ab631f7a3d0590c32e91d672568a9689812c33",
+    "tx": "0xb275ee2375429b7b4f4ca61cca7a8e8f35f70870300a4300238c3855268fc1b1",
+    "status": "success"
+  },
+  {
+    "t": 1797003902882,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x3fb9b7bd585255f68726e5792b1ce5644d33f9b61389f0d7439fe2ea15c44ef3",
+    "tx": "0x1c6487cb18f7f399ac83d622dc0a2449e768935719fe98a467d7daffd4f8abcb",
+    "status": "success"
+  },
+  {
+    "t": 1797006302827,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xd39d9daf63af5e1301d35521beb515a9ad8e11f35a6dee15e558d836864c464e",
+    "tx": "0x9af145b696cc408a5be5716076b948795272dc63ff00d0adaee1c4e1d6b8e20d",
+    "status": "success"
+  },
+  {
+    "t": 1797009908987,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xca91745b878bbe9b0919d17ae5586bf4eb54ed08e03ad67fb897ed26cacb820d",
+    "tx": "0x05dae9b0a824b3020ccc68f7d257b0e14e469825e6b91d4dee5a23e0508f31c2",
+    "status": "success"
+  },
+  {
+    "t": 1797013509827,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc0629bc60b390eb8f244b1b6ed027227ee6f3c4c51c89f5e1bd2d7319e772a31",
+    "tx": "0x676ef55857dfae701c0234c84fed0828d98b42a7c3aa0806cf4f8647930ed798",
+    "status": "success"
+  },
+  {
+    "t": 1797017103289,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x11cc5054bb68071c093433a53d687aefcd4e91206a55cfd9eb6607b60d97fcd1",
+    "tx": "0x8dcd588ebf6586a05e040566f10467430cd0b94245f7c75ae9eed85bd8f80e7d",
+    "status": "success"
+  },
+  {
+    "t": 1797020703305,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xea4981d8d820498a62e7593aeb96d745df39a4ed9cb2aebd4d549bd2c63d1d23",
+    "tx": "0x3e6bae58656b9620f04a0d9ed834d3460ec55344f097cfa23003bd55dccb06e5",
+    "status": "success"
+  },
+  {
+    "t": 1797024304538,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9c05bcdad30717f074d16b9cdd21846188dcd881b6164094899ac0a917da205e",
+    "tx": "0xe40f5970155f5929a3f1a2f790a245c8c9b52f525991f935a747ffcf1a30bde6",
+    "status": "success"
+  },
+  {
+    "t": 1797026764157,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xdc6ee6f9a5dfdf00fd22960bfebb05707a9fe934d98794ead4d72206db551573",
+    "tx": "0xd7c48ace025ed65b165e0022c477ea742d3b663bfa6755198bc9dae72c97d6c5",
+    "status": "success"
+  },
+  {
+    "t": 1797030363151,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc1e9c2f0c972fd42fab80868e8e0d212f74fec23394edde74dda7417c96628c7",
+    "tx": "0xe207f96357fd9407f03df1b992ddcb802d76332a6ac08a4185b29c6155a3237e",
+    "status": "success"
+  },
+  {
+    "t": 1797033965351,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa07b11c86fc6d248a35e6a8a7374148c8ce5874cb52c44b65cffce4ffe0947f7",
+    "tx": "0xf6482ba1dacee6d32deb849197438d2f0da5630c2c2271fbd2e03d3a6bbc0faa",
+    "status": "success"
+  },
+  {
+    "t": 1797037566230,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xabec7e6e8f115a2f4801e650e31227343f2b302b869496f0d22db6752f58cce4",
+    "tx": "0x91b32bd93567f8e872e02f41dcd590e9bac4267ec18a0874157d751d70838116",
+    "status": "success"
+  },
+  {
+    "t": 1797041165005,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa1a5ac2b377047721ea8738f332339aa44b7b4e64410dda65dd33e37b9674a08",
+    "tx": "0xbc4fc50b25391db046a874e1a9f393661b0e2494083a878fe308ac6457863105",
+    "status": "success"
+  },
+  {
+    "t": 1797044763179,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7c9e06df226278e5b9477cd4edee1415c84b969b0c6e16c3dc279d93b5661e96",
+    "tx": "0xc4c59968a25fb1269ce0512fd9db426650dbb656bed12beb1f24e995baf891b8",
+    "status": "success"
+  },
+  {
+    "t": 1797047164619,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7477642ea6bb2d6b675d7c909063498c4c67d514c42a75dcb3096063734a14ec",
+    "tx": "0x40534b55875ab0627105578912d54c3c50523adcf3c2115db6e4cef94561c79e",
+    "status": "success"
+  },
+  {
+    "t": 1797050765416,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xd767627cfec7abebc5bb1280044fc5556ee3607132883900d70fb0e106936f31",
+    "tx": "0x18bee375e03055e0b45a4e4ec3d5beedecd724c8f6cec9611eef2f182464bdf7",
+    "status": "success"
+  },
+  {
+    "t": 1797057962820,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf11b49a7ffc4e863f3c42461e46dc0df4e2e233fb1a23459770040a3f93dd375",
+    "tx": "0x1897e22e239c90cf4c22eb0af38cb6be063554356e80a15d9171857e61deeaa8",
+    "status": "success"
+  },
+  {
+    "t": 1797061563526,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc39c9cb09d5bd8cc17ffe25e174d801b7102c4b520c9699ccfd52b49ed34fe58",
+    "tx": "0xc08c59416c8dfa4452a975b5ac99ae06a8e6b2d2e750488f11513bb5a4f58263",
+    "status": "success"
+  },
+  {
+    "t": 1797065164466,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7262b8b3e2c7cce457fa93827162f6e4ec6dec49b519695d5bdb12c0bf66e2ed",
+    "tx": "0x8c5d12a150dae49f4de94fd6cd221660440938cc6f12204409962d331d1446e6",
+    "status": "success"
+  },
+  {
+    "t": 1797067564525,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xdd2aea52fa752d336e270ca2c21b87522d3020709163771cf2a9c64470520527",
+    "tx": "0x62b0c9591329df13b000321fd4d4d16b9a1d4a9065abf93981d0792e6c6aba48",
+    "status": "success"
+  },
+  {
+    "t": 1797071164418,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x792044d53d9405711e476b7bd92f7377de9c81435be5d3d5161123e9b9ec8111",
+    "tx": "0xc020910fdf010cc2bdfb6513332d80de36f423b09f8f93a2fa3bc32fb914f7e1",
+    "status": "success"
+  },
+  {
+    "t": 1797074764747,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x74dabf3321ffbedd0bc5846cb3e95fba34ab270841819e2f55a2aafdfcd1a834",
+    "tx": "0xd6ea59b36ffdc1a6188481c7d8293d8222af44306b5bcf6cc3a4ff1f457ae6e2",
+    "status": "success"
+  },
+  {
+    "t": 1797078363233,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe4ac33985cf58bd963c7caf85b155448861f6853b8600406f18aeea4ebb68d49",
+    "tx": "0xb11b2a4239a00092463e9948c2cbcafce8a166746552f08408cde2364ae77c06",
+    "status": "success"
+  },
+  {
+    "t": 1797081964699,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x788a9f82d20079c177459080f0ee2a3e0a6018294654cd5451d3b27d94f08210",
+    "tx": "0x1a567ae2134a64e8af2beb08facebef85f2a820c3fc801d6cd37e18ba91fbc32",
+    "status": "success"
+  },
+  {
+    "t": 1797085564828,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xd333b878ccf91baaa24aa9986943625edcc1f39151782aac2814440002a5d8a2",
+    "tx": "0xb53fd414c7ea5d4671206f4e6dc68261463fc75d025ed53fe417447f7441e6fa",
+    "status": "success"
+  },
+  {
+    "t": 1797088023104,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x3a9546e1db565a9af8327c550c798cbfa53b9dabd355343d9000f55dd2c7ddb9",
+    "tx": "0x7f13ffc36a58d3d20d64a0ec5b9d869da7376e2ed9edcb5cc0391c58d1f263b1",
+    "status": "success"
+  },
+  {
+    "t": 1797091624786,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x36f1c594a1d2415a5a06e1f66a6f2a2a377be2cb535135b14b32d8b2e3661dee",
+    "tx": "0x33354c816122e9381b8d7004ab390545a01c3a2e30e36f39bd7f745847f440c3",
+    "status": "success"
+  },
+  {
+    "t": 1797095223754,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x25577526895cbff5e43b7f03f3e67e4339ad755a2e2ccc4eb2b16c9af4198a8b",
+    "tx": "0x63acd11018090257a816ba50f647e70fed4a6526c873511cebe3c23721dd44ad",
+    "status": "success"
+  },
+  {
+    "t": 1797098826675,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf4f5f0939dd2f0e1cb74e12b3f42618947a7c999fe7925ee0c37f00133319760",
+    "tx": "0x6f74372d6495699116cad4b2ba6d9f1e5b6511da1a597599f9820e92a2751e09",
+    "status": "success"
+  },
+  {
+    "t": 1797102424316,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x76f5a953b731a14e2bda7a09871ef69915acd53267336c36a6457559ab82980e",
+    "tx": "0xe4798dcdac2cb39d49b660fd4692f5f2565a7303af11fc39d2e30fac44bf3726",
+    "status": "success"
+  },
+  {
+    "t": 1797106024319,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa376c58d8a7971cd9060100c27d3ae1ea43c78e10727edf558d1d10cf8ce0864",
+    "tx": "0x4451f697a20e14b43cb8781fc693d997a9810fb1a53a05e7ca7d8e22df3e4bcd",
+    "status": "success"
+  },
+  {
+    "t": 1797108422679,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf6977230efe74d426ae1403aca516492ca772a283288f858ea8816be9c65866a",
+    "tx": "0x50fa14d118ecddd912bd2116d72e38ea0315e3d28b3193315e8f2d864db833e7",
+    "status": "success"
+  },
+  {
+    "t": 1797112026459,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x84b26ef31b5a990608f5b28186d710f2bdf201e888817da123658aa86de93937",
+    "tx": "0x7c4e1dcb1a1965d55606b7f713acd2543ed82ad57011c0d8bd86f5ac3db5d1d8",
+    "status": "success"
+  },
+  {
+    "t": 1797115622638,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe6783881734d770536d65141da1a40043f61b4c45e736802033c9001a3bf887e",
+    "tx": "0x1aa13fc319bef9f43a803da573654318649586f6cdb845e1659136edf30736ef",
+    "status": "success"
+  },
+  {
+    "t": 1797119222796,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x14f21796fecee8547d18be4e307a27659883e9d8fe834fe0a1ed9dc77db8b0fe",
+    "tx": "0xf2f3c856af1560003c92c667f45094ced1d304155906f66b5f8fb74723fccf83",
+    "status": "success"
+  },
+  {
+    "t": 1797122824264,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb427fa4fabbe5add52776a7d943c9e95c846b8e9fe3f0d2272a22bed6143ebd4",
+    "tx": "0x4c7716aecddd9841a46feea0cbfed5c70df24a5f76bbead13850d5e58421cef6",
+    "status": "success"
+  },
+  {
+    "t": 1797126423733,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x550cc6c9d83053a45f3c9db34eeca8063e94881d7ec14847c5befea13365539d",
+    "tx": "0x19ee4c11c4e8403c8795b0c00f2dc4cc0f0e9040190c8ff3a08e9072ddf408e8",
+    "status": "success"
+  },
+  {
+    "t": 1797128888489,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc25c84898c622a00a1d4a12ee37bb21dae8aacf39b9361d186d853bb6e24535b",
+    "tx": "0x3cdbeb4eac183c5efc0b37496a0a6e3d6a9fafda7cd5caadd031ef79fb011d66",
+    "status": "success"
+  },
+  {
+    "t": 1797132486459,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x828a6f9def9de2d75d899da2ff86bf5581f4e7c874586c2b7f8124bbcba213e9",
+    "tx": "0x2bc6b139956335753db935ca730962f8f100e1ab14996e69b8f14bc958bc67a9",
+    "status": "success"
+  },
+  {
+    "t": 1797136088333,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x3098537f7771c27f24512339adfaafbf7f9f3976543a5b6353caf6d7dd416640",
+    "tx": "0xc37bf010100dec48234916e9bf977d64b4808ec319e4e54ded56545ceda7052f",
+    "status": "success"
+  },
+  {
+    "t": 1797139688104,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xedf02b06ae2b46d3e595a198139934b0b1a604d24efbe5e58b42cbb9b0431eb7",
+    "tx": "0x9b682b79b6592aa7572049f8c79e77887e8d82b7fe6b5729a0e5cd01ee353db2",
+    "status": "success"
+  },
+  {
+    "t": 1797143222922,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x698d570df791c233b5abdf1a2f99299a29b3ac2e979604c0719f90e7b935285f",
+    "tx": "0xfe08b9ad7d2e7bd1460a318092b683731789a4cbc760ecee12344c50b5f389f3",
+    "status": "success"
+  },
+  {
+    "t": 1797146824833,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x78cac7209f5b6a60a5e7e176672341694746fdd716e218fa62847734760cbb18",
+    "tx": "0xeb618e18e62821ae6e16b13012c739caf320856769522038a44b55a33fdab5ac",
+    "status": "success"
+  },
+  {
+    "t": 1797149283738,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x82ec81975a4bc1e0673ca8b6f27638b7eb2d8536bc7a286c4cec6fc4dc32f6a3",
+    "tx": "0xe592b5ab63f030afd03e1a946de47efe2bf6efbc163bd19c6120133802974e22",
+    "status": "success"
+  },
+  {
+    "t": 1797152883253,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x422358ef0fe3e3e9d1761555ffa2c6351921dc1c3655cc6519d3ca29c48e5a2c",
+    "tx": "0x9f40c9e2ca82916a135451a1fd80253957968488aefa87f17ddae1900c27cfd3",
+    "status": "success"
+  },
+  {
+    "t": 1797156484370,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x18ae943e072b890ff06fff8bc34c9fee71ec070a5485ede551727dbc3743f136",
+    "tx": "0x2357c75816f1dd0f853cb3494ad67ba2ba710d89d0b0278ccca708095ae4118a",
+    "status": "success"
+  },
+  {
+    "t": 1797160083009,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa8e38030838d305de6f7c1bdc0027eaea6dd25bdd65e8e01e07deeac6ed60403",
+    "tx": "0xc60a213c2d2a57dd1188503b20b5da1c63ad7e08a41d56b7386415d41124f124",
+    "status": "success"
+  },
+  {
+    "t": 1797163683599,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf16d63dabc2ca95e673121f182fca01c056e13eb3d724e3f8ad789d9e73290dc",
+    "tx": "0xca1a2c6bf4d7d5eb65acb932d72474627f0b280e04775be6f5ff903e07f7c827",
+    "status": "success"
+  },
+  {
+    "t": 1797167283232,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe9d5458dbd709652a8aa3418bdfa75ceb371b01e11c966ee4e57dea981c6d742",
+    "tx": "0x13a4b65597e7f210fd9cfcc09035ab3ef9ae0982a595907ec0c11da4d48a9091",
+    "status": "success"
+  },
+  {
+    "t": 1797169683709,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x07063df5e2b25fc425d1d82153c3f4bba28b1d2788cddf30fdb55f4e86efc636",
+    "tx": "0xbbe88ffd049015ebc048a10a321dd1ac8fc9f6fada6ddd5e9dfe46054c8ee18c",
+    "status": "success"
+  },
+  {
+    "t": 1797173288026,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xab6d887c7a8be7b386e4e9070711f65d7153a0432176e0ba2ae006f4e5397fab",
+    "tx": "0x0ffce9d6aac85452b3ac524ff54a317944f88a5cbb6026926ef059c39523911c",
+    "status": "success"
+  },
+  {
+    "t": 1797176883377,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x96a971e1e1e30f4df121ed6cc9208117faddf4bb7633d8d444acce984e4f7480",
+    "tx": "0xba7600d5916956d0892d64776430222f84699b74c39ce92986f6b8f29e0304f7",
+    "status": "success"
+  },
+  {
+    "t": 1797180483826,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc10fe6314608b95cd139474f6022f2e28cfc50ddde4373ceb872754bba05f1a0",
+    "tx": "0x48697fd5a50afd4c716fce9cce931164e940642427c98eb8a63559ebb14e9ba8",
+    "status": "success"
+  },
+  {
+    "t": 1797184083591,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc584fbcce967fb6e71e5465f99ad2645dd31380b9a23069f2ccc0055fc9cdf93",
+    "tx": "0xc958fd94016be9335ebac6b53a115d641c395981408d7bb373e6b12224d84a95",
+    "status": "success"
+  },
+  {
+    "t": 1797187682826,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xbe33de03724b32b42f299b5b36d97a2eaef5160c45e0cb0cb7de496d3ca23361",
+    "tx": "0x8edd484c876f0fef80865e233d20fbc483cef3b9a61efc7a396d549feba4a16b",
+    "status": "success"
+  },
+  {
+    "t": 1797190143240,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x386b2cba492b6403e98c4a9df02202ebf7499b2ca43c54885cf09f1bdc7a5d46",
+    "tx": "0x7729e992ecac2a78d31dddf272d3ba369e0908dc490da515ac0f91f0b59b3ca4",
+    "status": "success"
+  },
+  {
+    "t": 1797193743479,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x02befdbf57a8fca8329fee8862a7067f9c781ab9fc51183357996cf2321147d8",
+    "tx": "0xf62a4ae6f0f1c6c223bcb8be3e485fe5cf8066f7ebb8cc3e0bdcb65a12990bf9",
+    "status": "success"
+  },
+  {
+    "t": 1797197344413,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf6a677ea218ffbf479423e6db0013cc9c54a4568128df867316aafb31c439567",
+    "tx": "0xf21d41e5bb095ebf42fc02b5f7a6bd78668e4b97565e86a7da25577ffa19f2b8",
+    "status": "success"
+  },
+  {
+    "t": 1797200885236,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc7cce75ebec8a35b2aa387b66e12d7aaaedde002882a56db1c4671dfd8c6d175",
+    "tx": "0x96d6591211013e31f341256ee5f8e37c46e0f854c58750b59734d6a9bf0345c2",
+    "status": "success"
+  },
+  {
+    "t": 1797204544893,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x97a809a0ea5bef40b564228dbd50c237ba58b2111d5413fb3c4a57b95efe5859",
+    "tx": "0x363a05292333b30f2ba53484db3c1448bba93a58f45a417b3bdde35eb534d8df",
+    "status": "success"
+  },
+  {
+    "t": 1797208148067,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x5a6aef7e58802d964b66e36f052530b5f106c290bdc24e6ac4dd3ca4956e19eb",
+    "tx": "0x16778240564cadbc231560750f6525059ee31d46be59ff87037c34892f738066",
+    "status": "success"
+  },
+  {
+    "t": 1797210543943,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8be26e868210e8d91db6f726aeaa6763a667c0c673c3473056fe50a3eb85beac",
+    "tx": "0x7c8e677797cd6fdc0ab4b3aa32ce2fc5aedcd44968dedabf8ba7224d98622ca2",
+    "status": "success"
+  },
+  {
+    "t": 1797214145373,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7f0538ed65ba6491e0a9825e23cc9b656cd05959264be452909b018e22c64770",
+    "tx": "0xf782d00f18c345cb597344258db3091327c2d55fdf0df3e8ae74608ccaf2a9d2",
+    "status": "success"
+  },
+  {
+    "t": 1797217744063,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6e501866375710028f8805972cc2248020975b4d64fe388cc097329b8e2a61a6",
+    "tx": "0xabea061ba539a4a7a371f7cbc10f999340d41272ebcfad571126c896ec27da02",
+    "status": "success"
+  },
+  {
+    "t": 1797221344390,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xfc02cba863a42921baab177446db23fb95e3816741b41bed053cb56fb3f2598b",
+    "tx": "0xe276271ca252b79cd59835cf84ce7e9a8525d4ad7557a37b33e389d5e9ec5592",
+    "status": "success"
+  },
+  {
+    "t": 1797224945083,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xce8e3f6e2bd3b6e916102403c5e855d89774d7b991187adcdff350ad515bae5c",
+    "tx": "0x5ca288783d821e1b28fdca7253b2272a277fbc0513237dc54091bc1d6d9e0ab6",
+    "status": "success"
+  },
+  {
+    "t": 1797228543477,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x3143b21ce207a43953b16403a850bcab83465903c3f7bed3cfa1b429c6ab8ba0",
+    "tx": "0x2de1bf372ed03adf002b565fba080074815f71a60d104047ea0ca9897b1679db",
+    "status": "success"
+  },
+  {
+    "t": 1797231006719,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xccfd61221b5af23e4d18c4d3ac23afe2e17c84a8d4ac55cec68a49122cc7a2d0",
+    "tx": "0x811e26c97b70661e1ac77efc458213d9146fd812f12f3a7a5471ebe43e37cd45",
+    "status": "success"
+  },
+  {
+    "t": 1797234543524,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xdc7b6234ce37555bd55ca42fa9327979cfbcdba7f525abf06101a9827d08ec22",
+    "tx": "0x546e37666b042f3220603348a5d2b67c728da4176349bca5580b0c091d6eb9bd",
+    "status": "success"
+  },
+  {
+    "t": 1797238143154,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7e9f366be7936e04fee9a7edc59d0ae884e927de1ddcf0047582f86f6bd00548",
+    "tx": "0x3870b07b9cc91ed899c9a13e2fea9abc80c343ae49328fc48267b6144d07d1ee",
+    "status": "success"
+  },
+  {
+    "t": 1797241743726,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x280b6aa3e0a9b13ea4578a6ee1250ae220bd9fd832a2adab9043317ea58e25fb",
+    "tx": "0xa9a4e9248b37b734831d44db5d6f5a838cf6c5835d0744749776c29fc037180b",
+    "status": "success"
+  },
+  {
+    "t": 1797245345313,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6d8652bcf00aabb70efd2b7db416c0378a0c22eb66f9b39162ae2a260ec3c187",
+    "tx": "0xce558a0b5f33cf87a7bf37ca5872b287e0b9c23988f744ea483eadff1658cc9a",
+    "status": "success"
+  },
+  {
+    "t": 1797248943466,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xba0c920053cd62d6f4d17ffad645016906ee2b1126512dfddb1b4b19f3654e33",
+    "tx": "0xbc475060d8ae4ce5bfb2ff711b8214f711111965ed223bb3a46da8303ceb8a07",
+    "status": "success"
+  },
+  {
+    "t": 1797251408561,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xda388f8e8b9d422cb690c89270fe9e5a0261f371d455be08968297428921acd6",
+    "tx": "0x72005217c7521f10ecf2c41674128f6c2f251c7bfbb2407d8ba8e36a6892fd04",
+    "status": "success"
+  },
+  {
+    "t": 1797255003118,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x32fa2f0b3c83a3d32dbb956cc9c87d4b02f197b4ffe09499c20108d06b3dd1dc",
+    "tx": "0xecf749af1872458963124318ee1657a947338c878fc4a0e87818bcb952b4cd50",
+    "status": "success"
+  },
+  {
+    "t": 1797258603974,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf2559fb0dab1d68b16f5e7f8cba8f66713319c086482d44b04f8c0114b47de3d",
+    "tx": "0x11c5fce429f54551a3b617ad37601358849dc753c310e4a9f6a5450118f633e8",
+    "status": "success"
+  },
+  {
+    "t": 1797262202796,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x978820d46e36b9517f1b73a6206e7ba407b89d80e9c48e57d362287163aff29a",
+    "tx": "0xeacb983bb02fc97d34123d6844dfe44ade736c6482633611c67b7f7f756b06f1",
+    "status": "success"
+  },
+  {
+    "t": 1797265808014,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x418c8d521dfed22a7af04b3147045705f07dbc3693232c681a380b4bffc2131b",
+    "tx": "0xa23af20621c42667c4ec2c0acc8aebeea624852d3859b6b69e97775f81e42525",
+    "status": "success"
+  },
+  {
+    "t": 1797269402884,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x1ac5cd02c5fb1fe43e358fd51c23fd523c65a4a76ff03bff9c2473a8529ed798",
+    "tx": "0x47e08e0e6fe1e2aa7df7ff2e16dd974338da841a88df92c745308f97c783491f",
+    "status": "success"
+  },
+  {
+    "t": 1797271805223,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x4bd8f54e4e99648563f9fb2398e64298cd9707354cfffcc1d60847c532e52989",
+    "tx": "0x6ffb5384fcf1aed063be41fa27cc37cfb410c61e58135e2212f39880e5a1919f",
+    "status": "success"
+  },
+  {
+    "t": 1797275402925,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x77468c94709c4661aa0362f9abc1a99642824d3f7b3330b112751c1fc943d780",
+    "tx": "0xddee667c4ecea4bfce62dc91f5ccdc1a5692f3ca806993079bc6536530da952f",
+    "status": "success"
+  },
+  {
+    "t": 1797279003434,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa2d939a092f8aefd1cb68e4d340aae1230a854106b25b4dcbe0624cefecf90ab",
+    "tx": "0x9e978a3ee0dfc861c7605c31b94424bd6ce70d5037eb88bdb16219229ffb627a",
+    "status": "success"
+  },
+  {
+    "t": 1797282602898,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf3cbbef7d9a0858fa957ebe78e7ab304ded817d1f4f08e26bd3198cda13988e5",
+    "tx": "0xb7d542e78a66abda0e6a0025b4b7c1231195d5f1ba1cbd6babd877d93e401117",
+    "status": "success"
+  },
+  {
+    "t": 1797286204431,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6c3fd50b5e1b2acbd2e10b19afa1ae8cc3ca82f2a4004f229574ff5535245ce7",
+    "tx": "0x3f81032c09596f96e29c85149637cae42f794643afffceaa7837d78f8b7915a7",
+    "status": "success"
+  },
+  {
+    "t": 1797289803172,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x73b2d26ab623f855dd5a316b28d1e6b008abd6fcf5026735dc511fb1070a38bf",
+    "tx": "0x95913eb931efd557a95a86b1249c4fdbb60c95d9f8e0d8b3e9939bd326455ec4",
+    "status": "success"
+  },
+  {
+    "t": 1797292266101,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7ea0c807b71ee795102891a06aa901d503cdfcdd4580563fb1e30c3019824719",
+    "tx": "0x9cfbf76eebcd1d6532f910c557c64fe27bafee9581e4a8f47672a79528a69f13",
+    "status": "success"
+  },
+  {
+    "t": 1797295865134,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8261117efb5318998d90bc15ce40ac4353c340a59519084370bb633282e32303",
+    "tx": "0x85ac16f1912f626c159dff71d02d026b8d0fcd8cd22308cfd0412c0ba882a557",
+    "status": "success"
+  },
+  {
+    "t": 1797299464149,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x682b6eb7cf2154b9db31a0e4d812b91c12d8012008b3ea9f4efd4ba2c27967bc",
+    "tx": "0x959548a92a9060aef37d616382d3cc658954383b67c1764603682357dea0b09f",
+    "status": "success"
+  },
+  {
+    "t": 1797303069226,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7024431f6a575ef3f599f4e6794d6834afa8631d0c70bddc7d9532bbccc23f80",
+    "tx": "0xe7ef2572e79e2d9597829c050261348853978171a43dafc326065a2d9dba2d3d",
+    "status": "success"
+  },
+  {
+    "t": 1797306667688,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7963dd0df737ea3aa8e3e42438e26db2693329aab76d29cac53b09f25388633a",
+    "tx": "0x7a1377484b03682c5cfe3e053cb186bc0e26089a87241f4033cd3cf98efd4cef",
+    "status": "success"
+  },
+  {
+    "t": 1797310268409,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x67d0c5b0e1b55012b4c53556964131d98d193d68cb9ffa6177cc0855c89c55ce",
+    "tx": "0x237cc32222ac028c0bd302df0c4b9401b66de5b3cc9d75833fe54577d6c8d186",
+    "status": "success"
+  },
+  {
+    "t": 1797312663545,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x00b1f9b92f19d39f0a77c68b9b5704bca0dadb0199162f22e9bf3e7efb20633b",
+    "tx": "0x37912fdbdf64ea55cd062bdc7ebc93e445e1180b9ff409ea3ef1976d0eea9e00",
+    "status": "success"
+  },
+  {
+    "t": 1797316263235,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x17aef0df986bd12a241655e05a53f8f9836a466c529aac022c7bc2070532621c",
+    "tx": "0x09c9de49a126eaadecf2c925e2aa86548fd64d0e167789950fa9285438504a3a",
+    "status": "success"
+  },
+  {
+    "t": 1797319862742,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x5bb529f661d7b3e44c5884a282ca573a34139ebe8d1ac62bf5b6633e1e1376d0",
+    "tx": "0xc223e3e18507ab7934a2f803e7ea7b27fd21c616863adcc9279ce0d8c9bd1733",
+    "status": "success"
+  },
+  {
+    "t": 1797323463555,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xcf81dba395afab9fe83a4aeefa42970f797403f22a8c0e348fb0741a319f1d9b",
+    "tx": "0x9eacfd0505be32f607945892ae45f0a629b5791e20543ba808191ffbed792559",
+    "status": "success"
+  },
+  {
+    "t": 1797327064092,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xea776ce44eb203d397b9b1eaa760ee5753aecd2a2b80cc8111ff9b51c73f1193",
+    "tx": "0x3fb452993e0500594ec7495ba554f24ed92b53756f3296ab59650cfb83eea43c",
+    "status": "success"
+  },
+  {
+    "t": 1797330663662,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x700946ae601642771caa0a43f77f25949f3bcee3516fc374cc838047557dc1eb",
+    "tx": "0x7f1c7208aa2e88d17d77326699e797441517c6276a02c56467033a31a42a6c57",
+    "status": "success"
+  },
+  {
+    "t": 1797333124454,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x712913a1e223569b29b22efdec30c42c82393fef3a72fdd7f7c03d6a2919d57d",
+    "tx": "0x86369e1af29487fdd889c88e3edfaa3ba35b2d3e16bacf7e97dea5912d139da9",
+    "status": "success"
+  },
+  {
+    "t": 1797336724447,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9dabd48a8de6154804508b08d0e152dcd8c5c1ab49f7ce53b14cbf477f6452b9",
+    "tx": "0xc3f4ccf08db09eafb9e2310a3c5b60cde9b7c1e2ff80e981c772e28f84f33e73",
+    "status": "success"
+  },
+  {
+    "t": 1797340324439,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x0497148af04825581dcc693954768ffa53a153d76fa99f96a087565e4c070acd",
+    "tx": "0x5c64b3cc8c564c2b8ca69a22b5e24513ef0730179969a7c2a3f54e9931ccd3c9",
+    "status": "success"
+  },
+  {
+    "t": 1797343924187,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9e99425187c65dc14987badfa838db65b9abb4de6416f7dbbc776ab95b19bc3e",
+    "tx": "0x605f55c91601d76d040bebe84a344d117e200ee4de37650af03c03ecdb14b4fd",
+    "status": "success"
+  },
+  {
+    "t": 1797347469189,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xbe0d7fc63fdf5423d5ee03054ceae0c32394924d7126b6f74652f4cb34ec7fbc",
+    "tx": "0x56fcbde815955c5f2af861ed5c283bc4a5ae6bf3c981cabfe2ab66272cabe99d",
+    "status": "success"
+  },
+  {
+    "t": 1797351123058,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x59e064591d847f4e183b6a0aa3e591d59d6673670f89ea3769bc96b6cde5f0c4",
+    "tx": "0x77af3a44957d88bcb02b4b5936429c845cc54a72e9d426313b04ca56cf0eb145",
+    "status": "success"
+  },
+  {
+    "t": 1797353523468,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xca820d4d3e5c0b696e9c2adee7abeb7063ca5c819bfcabd4b0c29e50a9465a07",
+    "tx": "0x5b870f26277d2279d7e8c1f5f3975054dac3d3d8dc52ef55cef67e4e4813c5c5",
+    "status": "success"
+  },
+  {
+    "t": 1797357124526,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x4274628199237c79f4eb178b6a7e9473498e3fa68e4ae083b595431a1def055f",
+    "tx": "0x66ca96ba0c9b706ef146b7ac3cdf45d8907814c9914a98d692c2c15c5e16ebda",
+    "status": "success"
+  },
+  {
+    "t": 1797360723446,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x17fc9688e2a1043bbebc3c12d3b16222f8a579a0a69ef633229f72760f58c1c7",
+    "tx": "0xb148e8a7ad4a9f5f96a681e06a27166d1df00cf4bdbc87cc322d24617bb82ef2",
+    "status": "success"
+  },
+  {
+    "t": 1797364322750,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x61fb521086eeb8630fc35b96b51566b7c5cdf82f91ecf4a483acdc7e3172ef0c",
+    "tx": "0xacc0b7bd79db038951b3fc1f346bc2da649d6e2f5f87520713357cd4890875ba",
+    "status": "success"
+  },
+  {
+    "t": 1797367922999,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc8f3d2dc956f79f070e1e5fa2e94caf91de006678cb9ea9aded81493b60fd16e",
+    "tx": "0x1e59a934c9290ef3b75e93cd3ca32c6411e6b1e210081ca8ab9d4fb1f3820374",
+    "status": "success"
+  },
+  {
+    "t": 1797371523250,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9101f053e67a76d42ad402afbdc41e5940d10465a0a46279b4bb6fdff0681ea3",
+    "tx": "0xa03fd24207377bce9f1ea430f88f078eaf78ab2eac0ce389fecb9bfd195bf562",
+    "status": "success"
+  },
+  {
+    "t": 1797373924346,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x71c9c2deb2a731c984528749ea5c6df75d331c1967624730530f5a39cad0cf0f",
+    "tx": "0x4b9c35b5c6fa45ecdce7c795a198179e33e86ad1ddc1c6bb1b35a1f550879bd8",
+    "status": "success"
+  },
+  {
+    "t": 1797377524361,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf6d0145d04ecbf942f2a0003475ad1b49eca3ae4eb7d570e5be091dbd3ae53a4",
+    "tx": "0x77b2dbc03d3506eaf959609df5e2709f451c9933f56e691600e21450423a0a1f",
+    "status": "success"
+  },
+  {
+    "t": 1797381125602,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x13141e2b0c23cbbaf9480ae6001e947a7cfa4023b785d93fc76f1ff5c54535b7",
+    "tx": "0xc715bb9c66147141d1b71b806d2b6bc9f88742daf57655993c1db1e87a468266",
+    "status": "success"
+  },
+  {
+    "t": 1797384727149,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x0b4f4d1181f469982e537fa1a04ff8f5a062e1b8ab727bee6366f9380eff0e54",
+    "tx": "0x6e8654fd128bef6122b3fb445d9126072c8d7774635dd9b00c0799a770f6d4ce",
+    "status": "success"
+  },
+  {
+    "t": 1797388327496,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf73a2ffb80da9315a2d4b6c5e72ae7a8ed1cd37303c84b950cdc44bdc9cf5850",
+    "tx": "0xc631d5ebd8c7c676766b0b3d6ec28ccbf56d56b33b19de0c4cfeb3e05ee9bd2c",
+    "status": "success"
+  },
+  {
+    "t": 1797391925821,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x1230de5eff8ceec9b60653b7043a40df211297614346c5e4399e3bcc95d84457",
+    "tx": "0x876be6a576418f10f7e3dc39646636a16898eb91eb6ea25795fac25b35ef348c",
+    "status": "success"
+  },
+  {
+    "t": 1797394384041,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x2351b2841caa1d2c5a1b4ec3ee807fa9c612d782e86578c9b0c7739918fa8242",
+    "tx": "0x4a33a2008bd05b4fd8bf87249e1f522e86d3dcc6fcf1f1baa2852bc9ccd698c1",
+    "status": "success"
+  },
+  {
+    "t": 1797397984245,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x0a3e9b759c92bfc768baf5dc445a1da04af125f23f1301969b95e75f4c8c3559",
+    "tx": "0x726e53142f8158db9c86ab85394affb686378ef7204a94032fec9587639cbcb9",
+    "status": "success"
+  },
+  {
+    "t": 1797401587095,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x3aa7caa188318b084649527ba0f73a8e99ac6f76d45b14d358a0a98f8915ef50",
+    "tx": "0xd59772b43c017ca9ee3529d6eb29c1307b070e584c0ca61b8d5c40c04e0a3b0d",
+    "status": "success"
+  },
+  {
+    "t": 1797405185383,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa3e9ee6346e992b67bf80462ae15fdb9dee14413f9733e906882e07cf15fa94f",
+    "tx": "0x1eecb265210c10cef7d41c7b1162cb604b09a78449fc0d02ec84be8e0cc258c1",
+    "status": "success"
+  },
+  {
+    "t": 1797408785149,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x3045190bf08c18cf24b0f28a87693f65f8717c4f80642e5e4151168b1e5ee728",
+    "tx": "0x5597ff39122ad637390982d202fbb14ee6fd4729d1350ba5f2b597887f1ba806",
+    "status": "success"
+  },
+  {
+    "t": 1797412385661,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x98234ebf367959b9faae56533a239855dc6ecec4d3365151ecaef4127a849743",
+    "tx": "0xe2b482244369f994506f5a9ad8a7e1cac9b04e480d3e13877268f8ceb6d2f8a6",
+    "status": "success"
+  },
+  {
+    "t": 1797418382904,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x1b7a48874738c3e307d7b0af5c7b49b3db2d97e273509f12daa483989381d872",
+    "tx": "0xb935377a814871960c1077ae5634fc6cc783013b45b3155bfed5112f2e901771",
+    "status": "success"
+  },
+  {
+    "t": 1797421983518,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x282e8e705397c827b62f92aef82d7505fb666e05e24b7d5c742a08859be46f9e",
+    "tx": "0xc2db68c448881f331678c80fe9dafbb2d80443823f9ead32e3ed9cff38d3bf90",
+    "status": "success"
+  },
+  {
+    "t": 1797425583068,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb39232d48819dc6cf42313ed7a1e99082e07264f58ea854ac2a11cccb67b9e47",
+    "tx": "0xe82e0b27e5428bc44d1589ee0bd757abbe3a8e66aab9f85792fc68e6833eb62c",
+    "status": "success"
+  },
+  {
+    "t": 1797429183226,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x4441705196bbe37543330ba1efd128d0becc12e7dbc68ec78d444de7eb6fa3a2",
+    "tx": "0x5be2553d46b5e13eb80dd697c55f77c9aa3fc9135b5949e3006f4ea3cda7a32f",
+    "status": "success"
+  },
+  {
+    "t": 1797432784125,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xbb026369801753a98767c68307afd6f57ada6b342fb802001d38aa32c753f9d5",
+    "tx": "0x9f17205f1fe5d13e62e27218c7e59caf4ccbba75a05852d0a3dd10efd6815b63",
+    "status": "success"
+  },
+  {
+    "t": 1797435243008,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x3ee3f615c9556fb8968d52be46db839994fbc89d73ae640bb3a7139536f9b97e",
+    "tx": "0x61aa61c7722805b3d4ef0ef2b9b6c4b93893164a54123392dfd5d8bc38ae4a2d",
+    "status": "success"
+  },
+  {
+    "t": 1797438843583,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb86febfc6b17479d79295185f8761e7f432377c226723eadf140ec7441e525f6",
+    "tx": "0x14eb0bd5ca9407de2b4d5429699d5343a507fdccddfbdf844fbfdacf78c1529b",
+    "status": "success"
+  },
+  {
+    "t": 1797442442954,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x159c43b949196bf1715647f8ae0fe02dd757210ff271dd1259264b27fcb2ebc9",
+    "tx": "0x8c76198960b202392610bc6886bcb04215cad0576fe5a1d2680dacd738a3cd74",
+    "status": "success"
+  },
+  {
+    "t": 1797446048601,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xad4a88e35458da05a5b933607b66001dc736a77378f0aaa34f43e1e51af13c0d",
+    "tx": "0x8c59de27723e3066a6de3981bd6394fd310f332bdd3320427a1da14913d0f866",
+    "status": "success"
+  },
+  {
+    "t": 1797449642844,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xac47f694436969bb9d13e6a62ff5b6573dd05c00e9b67005a9ee1f2c6b7c8feb",
+    "tx": "0xc2cca7e33ce3f53a7b34aeb92c56bd43e2de617d4f10134e455e4279c59a8a23",
+    "status": "success"
+  },
+  {
+    "t": 1797453246859,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x3c5a5a31f9b8e81b6d7f3af4e30cc8ceeea9fd695a3ba5af9ba54dd64459f191",
+    "tx": "0x71b2fcba8fad8125a842fe91f87ec259ebed6cd9f10936cb64464e64b7c0073c",
+    "status": "success"
+  },
+  {
+    "t": 1797455645543,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xcd648b594aeacf996c39887193e1e929b941013abf63f6754d2aea036884e3d8",
+    "tx": "0x12ed7c93b4791cb6e597f685f7252148991ed714a24bb1864d8efa3774928ed3",
+    "status": "success"
+  },
+  {
+    "t": 1797459243379,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x58046c1e2ce3ad652ddc83b869917c0ca6f125f989d1250d5bd657efc994bb46",
+    "tx": "0xbda6d1cd278299e10eba2b800c1afdd98ba7cb59f8b70aeccc642bc02f21625a",
+    "status": "success"
+  },
+  {
+    "t": 1797462843621,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb874fabdca2f6467c48556994aa601deab35bfdf60eede0accb22bd2e296843b",
+    "tx": "0x313964e2a63bbb2c44647b76d2dd0092465ab09cf5d39c7f74e38b6b05b19d68",
+    "status": "success"
+  },
+  {
+    "t": 1797466444999,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc21d0006f9f2020303ffe1726c0d3be87c8c6452f8cdbfe1f8e81eee27233d55",
+    "tx": "0xa3b7d644484ebd3672c4d6c6cd079e13a2ebb12ebfc4fd9756c6be5a4a362939",
+    "status": "success"
+  },
+  {
+    "t": 1797470044463,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x189492b9af2e53e9451ed35b29b600943ac8b2c46212f29b3e816b56470a746c",
+    "tx": "0x5593406c381d61d4fd88f51fbd0a718d0318674201fdb2651a8c11692da77ef6",
+    "status": "success"
+  },
+  {
+    "t": 1797473644077,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xeb3ab070b9868a4cd07bd9e6a9c24692ee38d5f5fd918168e5339e143a3d8214",
+    "tx": "0x599aad19aa03f8da9ae966e1ae2cfeb8690a1210e3f4530ee38ca1d535117f19",
+    "status": "success"
+  },
+  {
+    "t": 1797476102815,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x34f87f40c531b89abfe2a9031ed9716722e464c28d87858e1954ff3cf48ea058",
+    "tx": "0xd3521cf9c99f422b0d52eca49f8e2f3f8c2ba32112dc96fbbd5214db03320f9b",
+    "status": "success"
+  },
+  {
+    "t": 1797479702932,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x54bb917df5349911247db20325fc5e9c60caa9b759186bafb061f6d2fb2d5f6b",
+    "tx": "0x1ab504b42171d24313f2362ac4f141b882540d893ebafdeea9ed95b85431ef60",
+    "status": "success"
+  },
+  {
+    "t": 1797483308152,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x624d90aa36f50254094389c8a10d00a0639096cafd563a5f10c27683edd91dac",
+    "tx": "0x9dba695f011d1d869a483e75b063a946122f22d5f8821952c6cb5216536fa6fd",
+    "status": "success"
+  },
+  {
+    "t": 1797486849342,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf8193bf702ef0b8460130daef47e6119e8899ad5a0a9f7a734671f317f8c93be",
+    "tx": "0x52af435084c655e4bc26f28569ffa41debce6738f510be02a9a26b0ae701d34a",
+    "status": "success"
+  },
+  {
+    "t": 1797490503754,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf2d80e616e11252cb516605d00efb9ce7129d5388f93e42179168bdbe916cc89",
+    "tx": "0xc08a03c8d62cd88e8023196cc6455a70b9c89752a58739e881e59c648b10486c",
+    "status": "success"
+  },
+  {
+    "t": 1797494042077,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x044b2a584992a68c6fd1e43601713b160810ee272876bfa872cea2819c0089e9",
+    "tx": "0x768cf6c559d64d164b785c231fce6d60af3597677292719c8f466608aea735a5",
+    "status": "success"
+  },
+  {
+    "t": 1797496501993,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x0a3aaaaae4764592bc6b33fd862c8ba006826beffa18007baf739a33cfd037b7",
+    "tx": "0xce150c9458083583090d5485ae24578d0ef1bf58b1c681f450a15d7ff3daf88e",
+    "status": "success"
+  },
+  {
+    "t": 1797500102123,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6fbdad5e01d8b6f66079b9cf67ffc1f379f1a7b4458862f4f91d3a280cc2d016",
+    "tx": "0x4f4098867e7e3f8cec769fd755bbdb3470d3108fa4b12c2de230ba1b9a3572a8",
+    "status": "success"
+  },
+  {
+    "t": 1797503701733,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc7f3dc40c8476bfc5e6856649dcef5460c37b3fa1786195ae314fbefafda45b6",
+    "tx": "0x024435e41afc916f655642db7b74b19dc2321f8d379238f8b468f629d8e9c795",
+    "status": "success"
+  },
+  {
+    "t": 1797507301638,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb396a2b4d91a1edeb1655ba2b3c6cde1d58c53ba021ebfed4a1d8b958672e397",
+    "tx": "0x141e0164525cfbc3df55256971b7c7314cc7a7fda090f12813e434fd9da566f6",
+    "status": "success"
+  },
+  {
+    "t": 1797510901945,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7df3e6c8639ac7332ac9e8a8ddb0e1b1700c8d534ca8e24c875fd9a7954885c1",
+    "tx": "0xbea17e863d96cb9aba0d7953409cf6b1dabb5793ab1c353f5d5ccdb4008a823b",
+    "status": "success"
+  },
+  {
+    "t": 1797514502410,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x47269931ceba0db27a0b2f54519ff1b96bae9e4809dbd4dcf4e54db14872c748",
+    "tx": "0x31aa2c4fa247add7234881e2585b5154db079cca545f92916ba06301f35651a7",
+    "status": "success"
+  },
+  {
+    "t": 1797516902365,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x49fcb053c77b7cb3e1ab330be59a5a331a062fa9c29f9925ed4995e3e4a27319",
+    "tx": "0x19e1ecded38b511d3d6468d09fd440de4a574003df7e11521755b66b7ada2b1b",
+    "status": "success"
+  },
+  {
+    "t": 1797520502563,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xdc14da169c1db07d6fb79cc8655a7717d7a4af26f8116ce2e8d46b8f9e194580",
+    "tx": "0xb14b761cd6c360fb22f954a323ca79935f20a6e8466c2fb2fa9a95bc7d12ae34",
+    "status": "success"
+  },
+  {
+    "t": 1797524104597,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x81bf70e2382efc9704edca12efc88b1c446c6968a9982e3b59f1666bdabc8bbd",
+    "tx": "0x9cbe1ffc89e7107420ddc902455aee01f9a0cc0f4f67cb51be9fd30a256db955",
+    "status": "success"
+  },
+  {
+    "t": 1797527702636,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x0baf9cdae38da51fd049430759c9ad6284596ec3be663e1bdd47c43a78e1e6bc",
+    "tx": "0x85d10da7a549b8a0dfb8d6d97c02be438dfd3a5813c9f6ac3751ba78444d8a66",
+    "status": "success"
+  },
+  {
+    "t": 1797531301785,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x15bb5380c42c3125837aaefce0f89159711b40e585f27e0488ec19cb9602f3f8",
+    "tx": "0x7bb01657cf419acb692a91dedcc1fcfc966d099092d3258443d0a858959f4e9d",
+    "status": "success"
+  },
+  {
+    "t": 1797534905377,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x28253e241d1bd24c052ad5e2e7d0f064db2f4ce0eb9d854496f5a1e068fb0995",
+    "tx": "0x1ebec1da82315f513d551096081737123a783145ca461dce2e82dce1c4a704c7",
+    "status": "success"
+  },
+  {
+    "t": 1797537365986,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7735550f1326b5e48695d6c53ea2c66cab79d79919bed81cf31d23dd09c70b37",
+    "tx": "0x7c5841d709cf8945edd2ae1edbb779478b87d497219f3599be9e1cb468de2595",
+    "status": "success"
+  },
+  {
+    "t": 1797540965842,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8a0b959c8bcc69a811d5fd02e571b25428b59d1715faab1f042f8b0f51e2842d",
+    "tx": "0xf8621da4087e7e4f00c80d8d318295c28ce4dccbe7e28fcbabc3dd8497114a8c",
+    "status": "success"
+  },
+  {
+    "t": 1797544566977,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7ea884f27bfa6389f940cddc0e64827a8d2c3a8c1df08f9594ac1f8341469af8",
+    "tx": "0x0f43b7ed4a35e20f40f6091bca67a2614c3a3cdb55aab2db6fd19428bbdd3433",
+    "status": "success"
+  },
+  {
+    "t": 1797548105244,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb58cce93c4dfcdc1579b8caa468dc37d8adf2a5fa01da44a3324e6ef9a57748a",
+    "tx": "0xc3758ed848164c34f805d3c6355915b0b4f3e39852844c13ad1e6b6fdc0796a0",
+    "status": "success"
+  },
+  {
+    "t": 1797551766661,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x581031026ff6e22193dcd6c27533480d12cb2eb1f4f9640addc59f8cc5cedbf8",
+    "tx": "0x44ad53c0ec98905f4ceaac53f98b42c34c572e7c3168d02f860c007c95b5f110",
+    "status": "success"
+  },
+  {
+    "t": 1797555307705,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8207e5c36c92aaf1fc30f7549a4b266ca9fd751647539a69dc7cc3090ae1e3e9",
+    "tx": "0xdeb3b69baf81e9442d0bb3da162ce9b6106656375bff665daf542e9e2940c36a",
+    "status": "success"
+  },
+  {
+    "t": 1797557763008,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7e09f70d7739b2be2645ea5f82e4faec6869ad423cc851bba82e79c0b41beb4e",
+    "tx": "0xe81a4b539f1f0edc3ba12a4aff76a5ac7dce9a7daf729d908fdc8415e6dff54e",
+    "status": "success"
+  },
+  {
+    "t": 1797561363498,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x5dfab6e2f898156a23ac1e76c10124cad6642b71576574fac117b232758fde67",
+    "tx": "0xd5e76fd6dbc8ce1da8bffd441220d5acb6dc4ddad8102bcec2cddb0ab35d3236",
+    "status": "success"
+  },
+  {
+    "t": 1797564962770,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xcc154738cc0598964a018cf3b5a8f2024a6d050d136e6e152202f98f41d3d6b9",
+    "tx": "0xcb0bbbc58b6d44c340014a15c96865f0e8d92f53f9c3cbbd14b39ad8f9bf8fe1",
+    "status": "success"
+  },
+  {
+    "t": 1797568562214,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x1b2a4c654f16e987780b3f513bb2e7d3d03cb4a15cdb901186c981b95d5e9d35",
+    "tx": "0x28f95c175a618d6091f797b034e88d3545b70b8e7cfc5d8fcdcfd9c5ec1af91d",
+    "status": "success"
+  },
+  {
+    "t": 1797572161881,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x63fa3ea21c6a6a3556f3005f917af3bd20a3bbedd402be8a953626a03a312864",
+    "tx": "0xec364c25b570213f0b805c36b89c571d3abfac41566121624bcacf45831991da",
+    "status": "success"
+  },
+  {
+    "t": 1797575763721,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9a853782bc1434c58fe8cd2d9102461db9f3f50c640d6083f06b7432264babef",
+    "tx": "0x0126825adf5fce7f1ae81e97a644fe87ef70c43cae579ed7fdee768f40297a3a",
+    "status": "success"
+  },
+  {
+    "t": 1797578165042,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xfbf543c4b53b5872e6debc29c5f03ffb2da317b58dcfc776b29499bb68b69613",
+    "tx": "0x1c0c06f9a982fd284277f0571bff512f6fe91e2ad8d141355c64ffbeeb1b354c",
+    "status": "success"
+  },
+  {
+    "t": 1797581762448,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe01d670611f54e212a2dd7fdd5e9437cc455a809fd59b061d1f6bfc5bf426422",
+    "tx": "0xc2d23b4e8ce1e8cb4bdda4c017d03ca8ff81864eaa870a28cd6c04b228a3d432",
+    "status": "success"
+  },
+  {
+    "t": 1797585366134,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x4730224c47ad93b84e2a3ffa4769aeb68b1b75946c5eb5428abe48e838374f1e",
+    "tx": "0x86a17137f027f00ffe21f6717c994fe964e28b9f343d5c375299ec7e43febbc1",
+    "status": "success"
+  },
+  {
+    "t": 1797588965724,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xd2dbc9f6262bc933029699caf85742deccae06d9024bd4e62f755c7a7c741de2",
+    "tx": "0xb00a3e21964e544a14f6a7fb37ad4acb176a47391a10290ff2c14c88e3d4e341",
+    "status": "success"
+  },
+  {
+    "t": 1797592562000,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9a31958b290c36bf59f2fa1c76f904f35059fedf64dc62924d53fd582bc7d77e",
+    "tx": "0xe028a55e702e9172390aa71e971b36477d034fbd44137ccbdd971c93d87007df",
+    "status": "success"
+  },
+  {
+    "t": 1797596165206,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe1c890dfee1000eb37910b49fa2d86cadbb4b34615c0b9a91bcabd787b737fc7",
+    "tx": "0xde8ccf4ff2bb2d0f40e5c13fafea6e9576f9385c01a8bff9efbc8832518e1ea8",
+    "status": "success"
+  },
+  {
+    "t": 1797598624188,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x1cfd492ab6d81bba57e0515d4666a0382bdc5e87c1c8cb35f3703bce06876276",
+    "tx": "0x711c749c73d6c581fbec511ee21927eb30aca358a665d5bab9f79ce8e442df70",
+    "status": "success"
+  },
+  {
+    "t": 1797602223685,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xd481c4e61f0a5e5cd64b6766178a7e882d9cd12abd76deb4e9a11b57f39b7bad",
+    "tx": "0x2120a0cc4f2601171e65bdcb9c036ff16a976cdf35a99a014a95664e34006829",
+    "status": "success"
+  },
+  {
+    "t": 1797605761587,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xadd60675defc0e9a20c7f3df0c896e444399028a720142ae0ec20a09fe4e1f63",
+    "tx": "0x50e4d08dd8457b8f3b971a093e03ddbe5da07d258e75c7b8ecddc366ac9f3600",
+    "status": "success"
+  },
+  {
+    "t": 1797609421820,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7bd401be5dd0cd67e3a2f965fc1ab759f679a4e81ada14aff95cb957f8954228",
+    "tx": "0x03802316558c9eb18a7f3a1a38d1bff911c9ad325c06b1694defae4eec1a0bb0",
+    "status": "success"
+  },
+  {
+    "t": 1797613023405,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x4623d44fde6c0b654e2396fc7aea8202bbc49f7ed14cd5cf2390ef38b059576a",
+    "tx": "0xc76a3151c253f7ca1b8b7f926b8234c10c840cf27556fac6a53e1f1191d886f6",
+    "status": "success"
+  },
+  {
+    "t": 1797616621677,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9bb39c42acb46532ce53b91a26cad5ddcaaf3eed10771eb87e987431804449bd",
+    "tx": "0x45513f195d1172e9a1e2fc7078ab16074fafc205104dedb738a15acb4dafccb9",
+    "status": "success"
+  },
+  {
+    "t": 1797619022797,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9503462605ae046d429ef1ddd34cd5c488b17b2459c32d1f5d6b8cedd884471d",
+    "tx": "0x22f5a8d5622c64626b9ca34d994842efe4a2a4c9d20ba6ca3456f407cf02bb7a",
+    "status": "success"
+  },
+  {
+    "t": 1797622627072,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9af99c6aedf056fa02c738a781ae9f37e4a3bcf56ab5537366d0fd453482b5de",
+    "tx": "0xf6e907717f3994ecd4fd77b39a4d99a023793afe84b29dd7cb9203b045074b0c",
+    "status": "success"
+  },
+  {
+    "t": 1797626222698,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xaa38a36b7c670cf815c4a14d7e452d57b381a3a7b258be75307a8239013d7fc1",
+    "tx": "0xcc41b6832877473ac4d17cb49c155705d7d0e4b232665af649b2e1555076287b",
+    "status": "success"
+  },
+  {
+    "t": 1797629823724,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc9d77abb45cb5deea26a7175fa134b05c0f8e2b41f8b88cb66104c5db9831fca",
+    "tx": "0xcd50a187d5df2bfba1aa8611c246fc4bc39b0851d02af2ed970f4c698f437296",
+    "status": "success"
+  },
+  {
+    "t": 1797633422770,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa5633c9243413ee4646227199c7cdc08c1066d474b5e0ee19aa1388fd744f089",
+    "tx": "0xc0866172db4316fe187c485b7682d4eb49c8d4a08362b16d272cc774713880b1",
+    "status": "success"
+  },
+  {
+    "t": 1797637021550,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x869330c0068fd85e3e593f6489340a1111659cc46d4e8cc5a5f236e9d83661f6",
+    "tx": "0x78f803540e815e1f5530219e8da0aa40e355d871a59c2f2803137eb550457fda",
+    "status": "success"
+  },
+  {
+    "t": 1797639483722,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc493a098a381a9738b39ed212df2f87faa3c0ee87e7f68a38242a7545a88536a",
+    "tx": "0x2d47c3b333045b48685b7a1a9f570f261f97b477326e8a24efd06b2cdf8c38bb",
+    "status": "success"
+  },
+  {
+    "t": 1797643083534,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x0ec12b5768b60089190ae8bf7fba21b96a65d22f5a82edf9a737ca201225d29c",
+    "tx": "0x3c25eef4db2f7f97cf31d2f85ff66f7bdabea89a0f5800043589bb5094dfdf03",
+    "status": "success"
+  },
+  {
+    "t": 1797646685510,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc9fa5018cad619c789151adcd11f313a9544149f87b6404880d7f0a1d721f0fe",
+    "tx": "0xe9392df40aecf94d1a6f1df329221516903f077df3ec4a46d44f615c512048ba",
+    "status": "success"
+  },
+  {
+    "t": 1797650283372,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8b683612bd75b6e2f0ab861624a0bc0e55aba506a88c84857117007ffc969adf",
+    "tx": "0xcabe332539df2c9dd99ed4708e5b9f29f8653b42fc84d6ea77ba2fceb32c7fff",
+    "status": "success"
+  },
+  {
+    "t": 1797653885317,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x122b3047e9f827ed525d741c5430a4ef5f93e8cabf19dd9209870e55d90fd321",
+    "tx": "0x7832c49efa365fcd05cd61e6b1a2cb64aa34def7bb7bc1404f2ad2fa738f30cc",
+    "status": "success"
+  },
+  {
+    "t": 1797657486005,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x2ae02fc57411ccda74f420933dfe87bee6cb3572dd86d48c35a33adf028d9351",
+    "tx": "0x4ce127194b23597ee8afa61d4ab17ac559dc95a93f3bb7c6388218b4bdb0d050",
+    "status": "success"
+  },
+  {
+    "t": 1797659884936,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6d0d749158f97526c337d54318e3ac3287f7a588a487f2cc77472a0dad17645d",
+    "tx": "0x88e1de7fff74ff5a4df1bce04e2e9c3fbda3ecf5ad2d872551275b74c3d9a5e1",
+    "status": "success"
+  },
+  {
+    "t": 1797663481663,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x943db78e8ce8a9dff48360869bd4acc0babb4e59a51c01c99be3b493015e4e49",
+    "tx": "0x63ead906dd810ea37bbe772a7d3ae711150cacb2a84b271126aa062227c9c3a3",
+    "status": "success"
+  },
+  {
+    "t": 1797667084301,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x1a8d88b862fde6efb47b714138a7d24deb18f5431cd6de13ddebec464a874dcc",
+    "tx": "0x3aea7bac97f62c7fe6cffb8885226b15031d010fe2f6e2c3b1f33f2c7e996554",
+    "status": "success"
+  },
+  {
+    "t": 1797670685292,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xd208eb711f23bd987e4d6afd70898d37861d37075746c8c2d46c6e2b57f3ac30",
+    "tx": "0xd2e88422e83bbdaf5d7ea47ee3f19cd69be73f41abbda328553fdb6787a5a2bb",
+    "status": "success"
+  },
+  {
+    "t": 1797674282070,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x0139a470e8b58abace899b0a256785b4cc75ee3f0138177d379f7de823be8abc",
+    "tx": "0x760925467907a395d84fe179c4c144730a2d2d6ecc571322142d9da78d0c1695",
+    "status": "success"
+  },
+  {
+    "t": 1797677884864,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xee9dc5c07d990c0a34b1bc5a661a6eb8dfa003b6b10c07aa5838bfa48c45741e",
+    "tx": "0xfc00e0a92f8582ab26b9789fc3380ae4c0a3521eeb37ad705b6fed90b4aac4e5",
+    "status": "success"
+  },
+  {
+    "t": 1797680343641,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x11b8610ae3f3a197f2117ebfca7820804a84458e214819a2841db4e0bd56887d",
+    "tx": "0xfa6586da7b596d163c1387c659ed5c01ae01415a10abb322c0e6081d76765485",
+    "status": "success"
+  },
+  {
+    "t": 1797683883839,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x653f520b4adca565b4fff3acd5ee74c81412ce8291ec279dd8b439a80049fa7e",
+    "tx": "0x90ba76e44f0cb7f48b9ef21857f9975bdf67b1545568f7df99c2bda10314d6a2",
+    "status": "success"
+  },
+  {
+    "t": 1797687543412,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7e7caaf1a6a1ef02dfbee71aaf4e65eca554fcd23c9ffcd73cd82f93e3395983",
+    "tx": "0xe6618b65a2bcbc1792eb0567bc5b6cd0fc6d3f90ecbd8a20be8abda08a5db33d",
+    "status": "success"
+  },
+  {
+    "t": 1797691142538,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe4e7b49a6811162a6c814c2203a081a68acab7f390c9fb5e808bf854ab099e55",
+    "tx": "0xfbd7386f1238acc13a27fd4c8786368f0a4d752833e61de65c26d32b15fc6aa9",
+    "status": "success"
+  },
+  {
+    "t": 1797694681669,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x1d87a313d8c36c489afec94263e93c1c4a35590309c06d40666f02ec649ad4f4",
+    "tx": "0x7e8970ec6613a44b80b30b60e7fc12a7c612bf45a6116fd7a08af5a812ffc2bc",
+    "status": "success"
+  },
+  {
+    "t": 1797698281819,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xabe75635f1e5c3ab301afb5182afa1956e8c7640c5889fb9b3b3be4a170b0282",
+    "tx": "0x8c027189c25b96a0c676f7223e098c15335261b09a78b82ab127947aebbe6587",
+    "status": "success"
+  },
+  {
+    "t": 1797700741876,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe7ac03b4faae25a00954457561c882b926c6b6b1d224ac9b50f5fcab9d4aa03b",
+    "tx": "0xb039776fdd79e1b39bfbb2bea88dabd8cb320f5f888b4a854a90a9216d329eec",
+    "status": "success"
+  },
+  {
+    "t": 1797704342248,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x94c0507d1da50cb824ac2c66d88a88f00776bd758cdb4dccd38481296be0573c",
+    "tx": "0x54cd23f71152e8dc8aab0246f8efcae07138e2535dc5aaa7c3eb98d1d11bbcea",
+    "status": "success"
+  },
+  {
+    "t": 1797707941711,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x05c5f9fc1fc15a21879538bcd7bdc2c541f2d9ee05ba7a847d97bbb083c80b86",
+    "tx": "0xe3e701bf3ddad2922a614d14198513a3f51c69c5c479ce3b9d080bb0f67165c6",
+    "status": "success"
+  },
+  {
+    "t": 1797711541840,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x2e64f25a35fb480d8cb5e187c2ca739b14bb59b3bf33075aeff64e53044d6da8",
+    "tx": "0x14001aac6b0a0d16c33f0309a4183176c9039c7a682b680057ff7a26f788224e",
+    "status": "success"
+  },
+  {
+    "t": 1797715142253,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa697b06dbef1d4f9ab6a0fac77ad9f98fe17d33afd1d25adf26ed8a5b85391c4",
+    "tx": "0xc1e229a26228ff894b2c6efb2393b9c3fd4a95b9e23d8e3a13e924950fa6c2d0",
+    "status": "success"
+  },
+  {
+    "t": 1797718742017,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8f52188dddbaa49594ea7501d8cd563b63ab586d6b465bfeaafe2b865ae02186",
+    "tx": "0xb37a7bd3f2e0a6235d3df837a95a3e97779e4009ca76ce39b3021413e279eb77",
+    "status": "success"
+  },
+  {
+    "t": 1797721141896,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x72ddf5d9505631b025c631c94f7ecc1f153261309089e22463adf35e1cd880e1",
+    "tx": "0xaf15696259c413a3e975a9a940525772fa23908b8710f8c084281fc65c2e3b05",
+    "status": "success"
+  },
+  {
+    "t": 1797724742579,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9bd08db50fe33e51eff1147c23f31eb905fb4754578da2e7359838c01de24b12",
+    "tx": "0xf66eed5dc4cc05d3a41748ac0897d6aba4ccb9a389e184f30bb8b2b755e7f6c6",
+    "status": "success"
+  },
+  {
+    "t": 1797728343861,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb8e9fb97fc509fa632e00e87b3a8b2d3bf1a9be225d1676ad2b549473dbc6d42",
+    "tx": "0xfb542a6bf8bc6b9b0d345a13146b29ab71ad300d85bcd361c510f730bd9f582e",
+    "status": "success"
+  },
+  {
+    "t": 1797731945539,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x76cea75420485a1c54f280008b55b68fa5323e8e84dc921f51c2063d4475eee1",
+    "tx": "0xad05d7ba2dc33f6207f16c57cc7acfe894d053ea553ee471f3d689182a4c1bb8",
+    "status": "success"
+  },
+  {
+    "t": 1797735541574,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x0f553243b3b65566ca82c163d3d59c80d397197416d14076a939f073816c822e",
+    "tx": "0xfb2a498ba2a89ea970f1f6ee414c6834273b1007bedb1626659ea230353d89ea",
+    "status": "success"
+  },
+  {
+    "t": 1797739144184,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x97de329e277efda65ff32b28926fe7f6c5a49b731a3c8ab1ca9a8679dd73d408",
+    "tx": "0xb0898ffdefb296cf24e403ae64828e07faab146cd3f69365c04375ee43ece1f5",
+    "status": "success"
+  },
+  {
+    "t": 1797741601698,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe1b5fd72486edccb44803f200a58e9f5c6c7a9e774e047b3d64711a5522e8ff5",
+    "tx": "0x5ff8a70d5a99de341323431fe10ccaeda7c5eae8f78433d64c2bf77d6b6a288c",
+    "status": "success"
+  },
+  {
+    "t": 1797745202150,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x742a7086b0986dfcfb24feff5e5a5cdf6c41b5403cf97a8268b167d78748e921",
+    "tx": "0xc11011c5a7dcd2b8a883ed2aaa9fad3b404b206b83d7e8751a094eb1545da6b9",
+    "status": "success"
+  },
+  {
+    "t": 1797748803420,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9554720cb3a616b7672046489e375517fbe3bdbac0845c755f9c3f031a168dfd",
+    "tx": "0x3c89dfd12947bc89cdde3e1332426a900992473f66f28b07834127d8a7e858d5",
+    "status": "success"
+  },
+  {
+    "t": 1797752402996,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x484cd0f0d457e6d308c91d1702bd66155e9307b1119dc034867bcc2172c8a656",
+    "tx": "0x45eef0a9c945d3bea04737d01819d18dbf410020854596afe4e564b1920f0186",
+    "status": "success"
+  },
+  {
+    "t": 1797756003287,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x2b2687d0cb94b6807ec343915bc80cde1d5636ddfbcabcda0f3d3ed29059a9cb",
+    "tx": "0x2160b3f174c84410c0ac724a3f699f9177355834e33bcb0adf6868d5cd13e7e9",
+    "status": "success"
+  },
+  {
+    "t": 1797759603574,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x2a1a3e0b8c93e885bafad41b5ccaeef2b84ff2f504fe5663d114e5510443000e",
+    "tx": "0xb11145c64d45d78ce710440025d0bd63eaca4a4fadb0417a8b3472eb650aec7f",
+    "status": "success"
+  },
+  {
+    "t": 1797762002111,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x64170071994595f1cb9bba8fcfeb54e151e49262955b1789828c8621a6aa3d95",
+    "tx": "0x1f91f601d14632d909856052d6402949226db6bacc199ba2d474cb4ab3f51d45",
+    "status": "success"
+  },
+  {
+    "t": 1797765601602,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe3c671f02632d2daab89c8619ed15660790156db35e4ebb643adb0643809574b",
+    "tx": "0xa52f06150e9c01676c8b718e90a457d1cb0345bad0c975a84767d4c2379927e5",
+    "status": "success"
+  },
+  {
+    "t": 1797769203306,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x2c1a4aa86763d99ebb37beaebfd8ea002a19e7bfd66cdb3aa5fe6b50d85a3f3a",
+    "tx": "0x2a405bff1eb3cfe3919324834d1b0de194821e9bb456a5e1cec533f48e534613",
+    "status": "success"
+  },
+  {
+    "t": 1797772806594,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa465cd1f1cd954765e593edc84fcd92c67752c2b0754a62ad23fd2321219b21f",
+    "tx": "0xb5a480239678bd15a2ca70b15ad6d10a6454a2cd1d66a3635d32bc97afa5e467",
+    "status": "success"
+  },
+  {
+    "t": 1797776403120,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6fbd69973cb308b21c7c890f7da86615179e8df6a2f1361319e4b783d48b00c4",
+    "tx": "0x2fc26c6e0780fccb8271785fff2c47ab117be6c7507a40bb1bfd7e5ad82b4177",
+    "status": "success"
+  },
+  {
+    "t": 1797780002958,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb40abff3c41f61a329e52e2dbbb8a596264f0ee5e4d96b95b7df6860ed19a7db",
+    "tx": "0xe2856c19d28629e69305992f825c487d9e92ade5c8a82d3b9c3c5a5fc14014a4",
+    "status": "success"
+  },
+  {
+    "t": 1797782464255,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x775bb40b0b67589258c815e69a1cf2725b7a9138ddc2b7bfc57950985c903045",
+    "tx": "0xd88d7e199893e1302582017fdec5bf6c9b8bc3924594cc166ecc8f14e5e60108",
+    "status": "success"
+  },
+  {
+    "t": 1797786003731,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x2606e670f9f59745d4bde4b75b6d23e24f55edfbf8dbd63a477c32dbc9a6153f",
+    "tx": "0xae56f5404f2436ccbccf809a12a9278694ea97ae348fae1e8d5d0aae54d62341",
+    "status": "success"
+  },
+  {
+    "t": 1797789603537,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x5f64591f4c58e4c5a4641c2a2dd9bf831a555a4fa706955bc02fd4f41b6057a1",
+    "tx": "0xf63739369360cdc392b2a3b9a3779a4b026fb50989507add6eed09555177b37d",
+    "status": "success"
+  },
+  {
+    "t": 1797793204015,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc5cbf79f972801970fa4d402c2f434f300910aa38e196a41c904a0c795ecef3d",
+    "tx": "0x53b9895464a6ec8d322baa197300a78deec0277bfe90401c224fc15f16477373",
+    "status": "success"
+  },
+  {
+    "t": 1797796801686,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x2a214a2b98b64f276886790dd903976694ea12560265e477dccdb3c3d98eac30",
+    "tx": "0x443e44ab170249157d84f3b55141d7c3de77a0881d654221f7c5c65ab81114f3",
+    "status": "success"
+  },
+  {
+    "t": 1797800465008,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7e0903aa4f63f05a811927e235cf4ba6f30ad48d285fb6b04cd7c8f8b302f0c9",
+    "tx": "0x3d0cda7ba91d904c6cc7fd2bfecd2a8b10fc6bc43dd135440dce38e61f065b55",
+    "status": "success"
+  },
+  {
+    "t": 1797802861552,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x56fa865816732995d4c7509be59fc1cb0bc3ff9a30cddf93a9d662b72cf91d12",
+    "tx": "0x0ffd724bbf0604c167be05386752cec704199caf1f57869dcea5b81d42d1dbdb",
+    "status": "success"
+  },
+  {
+    "t": 1797806461933,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xd025921c46ca4a7d8ad6a0c2cb964627c3683f1313fc62d122b8129669c4b17d",
+    "tx": "0x15b55c4a2c1c853f3c2c3bc823a1cf414cd4f190b4ce6bff54a2372363323ab5",
+    "status": "success"
+  },
+  {
+    "t": 1797810063108,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7fbf948fdc3d256f4efc039c9aabd7719d9a352199ccee99404dee87b3d41f82",
+    "tx": "0xfa071e89d5eb1e175c5f67e0387c7a643fd229824f3605c420b5ba604da82445",
+    "status": "success"
+  },
+  {
+    "t": 1797813663349,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8684f6f551abc55a24e346cb329e34f19bb01b8c803eeaf76e1d970f223506d5",
+    "tx": "0x1f122ed459469a773624a58eb038529630c6a94a93cfe8a6c6e4464f178d9fb8",
+    "status": "success"
+  },
+  {
+    "t": 1797817262457,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x50c34219b3f3840d071aa0dabfd217bb2a163777e79779e2f0a23b8d155ccb96",
+    "tx": "0xeb0a85dc66a5103e33198e394922bc094061b51fe02a970990c12ccacb1bc128",
+    "status": "success"
+  },
+  {
+    "t": 1797820866901,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xd50bb8bd4187ea966e763ef64d501e588858008a6d23ff508b901df881d25016",
+    "tx": "0x20928774c9164846b74cf374b257abb33535337c0913323ea001b0bdc838ff56",
+    "status": "success"
+  },
+  {
+    "t": 1797823261780,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x64d21790d00cbb426a1bc2410c9304b9ca4196671b2049ddba285c4a95d2592a",
+    "tx": "0x21ac601d112a5da299afd27403029fba9967b2194c1f06edda54fe18a72ce99d",
+    "status": "success"
+  },
+  {
+    "t": 1797826864531,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x647819393573457551564da77d86b77b66087c43bc1db00a076cb6ed8e2c9a47",
+    "tx": "0xd68d6431f9695bea6a538739d7399753678208c660d15e1606f29c7c5b55fa51",
+    "status": "success"
+  },
+  {
+    "t": 1797830462126,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x1964fb67eb55f718f717ac6a3b3253fbd31f02ff49f395f8a3b18986a924caaf",
+    "tx": "0x1597af336e110d2c65be3a21cf023df14cf68907fa4067d2b68211fc6747e607",
+    "status": "success"
+  },
+  {
+    "t": 1797834061859,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8658386859765e3e8285b3e8d39884955d469d90754ff05a3d0570085f9a975a",
+    "tx": "0xfe3d3f8168cb08a15f30c365dae607e6e958da18a479b3cd33f07645310727b4",
+    "status": "success"
+  },
+  {
+    "t": 1797837665022,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9b70be7e9f1658dfc6e6a5e72f1df4d4eed37a70463df6dd96e72fcef4d78407",
+    "tx": "0xd498a7dbe7ae612727a46a16b9de0691ec634a2c36747bb4889f7fd151006ee1",
+    "status": "success"
+  },
+  {
+    "t": 1797841261611,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x81619d8d33aa0068d511957b3bd07ce37ba4d5ac11c07839fe1c02934e136692",
+    "tx": "0x2ea4af76999ff64f66b929b7129ff338d0bf57382d0d22201f86698f26291def",
+    "status": "success"
+  },
+  {
+    "t": 1797843722014,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xdf646b63a0cec7d060054eb0480ea6bae52a6e876b4db4ac278f3a1dbfec0f8a",
+    "tx": "0x80ec4b083f059933f8272baa37ce5f97f85c6e115af815911f9bb50e24b8e796",
+    "status": "success"
+  },
+  {
+    "t": 1797847321633,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x028d269d2d2febdf286c7756c38f124404cbee5674020c2e832e430a76809d3e",
+    "tx": "0x5ec834dfb254f7d989e994412204135324154996d6e1e16bf31bfc543229f4b9",
+    "status": "success"
+  },
+  {
+    "t": 1797850921606,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf33eada84e6f5a06f364ccd54c63cb599e72f44e58d8141ea183ce776723a04c",
+    "tx": "0x103a8502ad1a6c7c3c93a102962a1d6c2477fff2d65952b8b14a0ed03224abd9",
+    "status": "success"
+  },
+  {
+    "t": 1797854522024,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7bd7f9a60cd260c45a55a3bf2ebdd2b794aab9b3cf5959d5f604d507c8f76cca",
+    "tx": "0xd18da379ac50a31e244ccfa7f54cade20328a09038cece713569818e73d4415a",
+    "status": "success"
+  },
+  {
+    "t": 1797858121830,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xba133c0fba086ab3e24cd670471d7a7a1ab53986737444b66c24f289f0070483",
+    "tx": "0x63b4eb9704c0c90bb613e58dcd3e1df9c6c24ac6ac088da5facaf698aa9689e0",
+    "status": "success"
+  },
+  {
+    "t": 1797861726829,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8a8c1edc23e1712fa0129220a8ac755ae21aafa9c575d756236e227e6d34b710",
+    "tx": "0x41866ded42b33f48f2bae502931525d6f170ff6afbbe39cd613bc7c9adb13988",
+    "status": "success"
+  },
+  {
+    "t": 1797864121656,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb55a33413e9318fbc3f5a6e5f4309adda86cb7f0dc9f9a56ee10864bc7d6ecee",
+    "tx": "0xdb824af59788000320f9674eaca9c6196681807f9e1b701d2bd841a199be7d7b",
+    "status": "success"
+  },
+  {
+    "t": 1797867722072,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa08f2a816528825aae3ea03c0cb7aa11e849c11d8995482b64f9268da86d7fdd",
+    "tx": "0x6bcf21b06eae5d46574a8439d39bad4abc5f69e31820c514bd67bda8b691793b",
+    "status": "success"
+  },
+  {
+    "t": 1797871384557,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8323302f32611aa3abfb73d3522f8d14a6b9bb83be1f8bc51e9d07a2a039059f",
+    "tx": "0xfc30af658bdc7d1b4700139176a61b2f09bc961bbef6fe2b8626824207ed5295",
+    "status": "success"
+  },
+  {
+    "t": 1797874923177,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x4e3fca5b2e85cf99c3155332ee1dca3277e37708411a7910071b02566b2a089b",
+    "tx": "0x319f0109c78f9db0eb060cb253afeb5eead5409fbbda2d87aa43a5a52fc84a6d",
+    "status": "success"
+  },
+  {
+    "t": 1797878521587,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9208f0b90fb79211757c902604886496e4659fe41c855cde9c7fb3067551cbdc",
+    "tx": "0x1896caed448069b13a5dc40814532b13d5aabac0eb04fe30a2ead8892cbd0077",
+    "status": "success"
+  },
+  {
+    "t": 1797882122608,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7027cb36ff1e6976d39425249651d9fb9c06f10f4a2bfef50f671fd6a3677560",
+    "tx": "0xbf203cd408f4e710b658b005594548253e711158139ffc0769dc6d6fb61577ef",
+    "status": "success"
+  },
+  {
+    "t": 1797884583287,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x75ce3fe4c354a967119fbfe6f83f245e54d96fd8f8b9502f13da6bc66da8e12a",
+    "tx": "0xa52db24fabd15ce6e2fec7dc8423de7f6c439106878c8d5a11da65995b1b0dbb",
+    "status": "success"
+  },
+  {
+    "t": 1797888183492,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x16d3aaeddf35208bccfdc42cb115f4ea24f9a8e2b65862aa7ed91ed808a30260",
+    "tx": "0x7e95370c7b948550584a11620368f248ce1681bfbdb716ed677fddb77432d2a6",
+    "status": "success"
+  },
+  {
+    "t": 1797891781799,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x2d005be4f8506117797b291bc03348fca16e900c3d0a3374c0c7b36069c4f5a4",
+    "tx": "0xd01e47cfe4fa7d24be218fe8e847b976c7da20361463f592d2fbc5d252554f8c",
+    "status": "success"
+  },
+  {
+    "t": 1797895381940,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc8c5c0055b659191b5022d6f6908db42090078b3d0fa41bdbdc4ce8031ed90f3",
+    "tx": "0xd49a5fea97b51a6811d5e5ad9a5d496aa52fe8965ab5567c64b4a37f3f2946fc",
+    "status": "success"
+  },
+  {
+    "t": 1797898984741,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x2fd10f9e486326e761d1ab4fbb8ee3554b8dd6d0c406324138a760a2cb6acc83",
+    "tx": "0x3184c489d1873ffb6871e817ed4263f4c0c3eec8dcfa45db3d2768be2f92047d",
+    "status": "success"
+  },
+  {
+    "t": 1797902583694,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9d09fced08ada5dc85032108810052ffa73fdc0339531fa4b23e2c08b76a7fa1",
+    "tx": "0x69cbe44b56608ee7a1f63b1236045bfa5eb902f2a16cc279e181ce89b6802715",
+    "status": "success"
+  },
+  {
+    "t": 1797904986611,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7b56eb6ed2473ced82642f82d39ee762253aec71e1148fc3f74ff4e353f940e9",
+    "tx": "0x47a20f64f528bfdd85d2a54c7a3258dd4e73adc7948792ea49a5eb9dff458b84",
+    "status": "success"
+  },
+  {
+    "t": 1797908587048,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xde150f22b4fd0ed5382d52f76e09441849080a44d8781fb8a1ead4257e1a78dd",
+    "tx": "0x4159b665d6da134ef1796a0c4595e86c2687e43dedc4b205125c727e5c2cc52d",
+    "status": "success"
+  },
+  {
+    "t": 1797912185728,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa46c7a343cae763730fa4fcb7abec3f4c940c739e67932b83f41478e4109351e",
+    "tx": "0xadae560434d4d79784db79784aba14bf6fc90f1d3364af22bf5fc3eb0a751b84",
+    "status": "success"
+  },
+  {
+    "t": 1797915781956,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6df8f84d2738c48636d45bc9e8672cbe31cd5b825000e80145aaa56197ddb0de",
+    "tx": "0x2f33e65897563010e4c26f1cc8360ac10a43dc6b83595be83c9b7eea0af08025",
+    "status": "success"
+  },
+  {
+    "t": 1797919386853,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xd2f6167b008302f41df33a290d6eaac745be8c32882bb4493cd0b9e097569fc7",
+    "tx": "0x6d742734a52c8193bde777d795a069eb2a31df6b40ae6641fd949410796d9d95",
+    "status": "success"
+  },
+  {
+    "t": 1797922985608,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x31653040785906ca1dd5039ecc31736d32cebb472e2f4945c7e3e6763fd422f1",
+    "tx": "0x10c5b9b8b1086713a10293d0addf01e2c158687ba01d1007a693c44081478dc8",
+    "status": "success"
+  },
+  {
+    "t": 1797925441740,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x66e2e722c2c320a51ee68d09c258eb0efc9aa57445026a71d6598f62251be50c",
+    "tx": "0x0020f92cc560700ad5a12ffa8037aa514c28b4334d24161a475be58908d8a37d",
+    "status": "success"
+  },
+  {
+    "t": 1797929042885,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x07fe06aa66dce3fa51768c5958b9ef856e5ad02ea6d4d6ef7544535deefffdae",
+    "tx": "0xb8fdae636330c0d97640c9b37c1eda2b70cf6b1476414f5258d0b868b96e6740",
+    "status": "success"
+  },
+  {
+    "t": 1797932642839,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xaf096c142ea123a95641fe8a274b7bcb4b1f3d575059b405cab27aaec1c3f887",
+    "tx": "0x754faef9a729a05ad411dc71adb38d6e7c64aa2cb44dcce371c656f085d02e46",
+    "status": "success"
+  },
+  {
+    "t": 1797936242997,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x974b244ae07f5a4eda2facfabca22a609db61a6d2d57b7895cb7d799c036aaea",
+    "tx": "0x32bf57074e69a48c36adade68c414fd6e90b5f587c4ff001ae58932f10176614",
+    "status": "success"
+  },
+  {
+    "t": 1797939841715,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x1bd7f48b304174dfa13992c40175e62a31cc6cca68f8e804babf7b995467346c",
+    "tx": "0x340f820bff3a69bc13d5b3bf37b30ecf556442e8aacf8b45bfc95c198c63e673",
+    "status": "success"
+  },
+  {
+    "t": 1797943443302,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xac137b9bf004e70f7fb2c129928a1eecdc46856b871489e5c3b0ae90e8bca2cb",
+    "tx": "0x5f7ea911f000136e16e1de07cc949259896bf257b0ee8b580150f9d6459863b9",
+    "status": "success"
+  },
+  {
+    "t": 1797945844155,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x50e49652d6ebe39751b93835de13aea923a68a6306d6360247c73b9e83584319",
+    "tx": "0x26f1608dec3f5bea971b97f13f0ceaa997346f2470abfc68e601e6f3ca8bfba3",
+    "status": "success"
+  },
+  {
+    "t": 1797949443704,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x63b9d8b5d22842cb29e81b4ed37b86840ecad44537fe18d653e9f4316a5632ab",
+    "tx": "0x67e43dd71e33ffbd5d44334e6c37f180195808707a84a18c980f87b2d7534994",
+    "status": "success"
+  },
+  {
+    "t": 1797953043748,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x03d143deb63595e4e4d1cb4d238a6dd8fe7d4b2f1661b5ad0744504bb7bb7b29",
+    "tx": "0x77ad746ae572f389df2f3d13aa667b91361fc61cec7c70d9f15d97620d082e92",
+    "status": "success"
+  },
+  {
+    "t": 1797956644565,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x95fe35c6628b3ca7010d22e9063079333f21ef09c7e1acbe7719efba48d8cc03",
+    "tx": "0x233e9eb9e91d1c32ffd50b61b11039ebebf91f67b452af619e0823f3828d0b85",
+    "status": "success"
+  },
+  {
+    "t": 1797960244878,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xc3e18e15a01afb6936975f2e14ca3d0e070917d15f2ae592c8cc9bc1517a78ed",
+    "tx": "0xce100dabfe26f29297fb8788f5f66d493048defa96c595a850ed7b93a01c85e3",
+    "status": "success"
+  },
+  {
+    "t": 1797963841691,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x07b58ebabcab0e07f5fe08a3f7369d9ab680d8cfd306ee5b6aad30bbc7482ce7",
+    "tx": "0x7be590f38eb9f09b3d150971e4da2a8fcb4fd1794e3b072632af5430eec3d95c",
+    "status": "success"
+  },
+  {
+    "t": 1797966302534,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x30672744f4a91994f3b3272f715226f0b500218178183b1eba128b47edddac9b",
+    "tx": "0xf9613c84682884be0849e85741bfefd8dac77f1a403223bc3b3433732bdd221f",
+    "status": "success"
+  },
+  {
+    "t": 1797969902008,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6a0d5d09af35ad6d6ff9905184cb1cd5f234c0a4ca5ca9d452c0cbf2156cdf3b",
+    "tx": "0x1aa56aae6ed0e6f465e91334f05b947f250b76a91449ff09b67a19ff34e06a73",
+    "status": "success"
+  },
+  {
+    "t": 1797973445050,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf9fe32deef514caec50ebfa0395d6653e19bd5abe4f205640eb20fb472c7dabc",
+    "tx": "0xeee0987bceace108b4bc45610e173d1b3397c4abae22b1dd3872953332c76020",
+    "status": "success"
+  },
+  {
+    "t": 1797977102651,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x798742a6d376d92d54b621265b63ccbe80bcbd068993ec9b94f498c564537b4b",
+    "tx": "0x3a0a601dc61c12fcebcbd8b9a572a0a3fc43a21531db4c5484f1325ee8a1fb63",
+    "status": "success"
+  },
+  {
+    "t": 1797980702884,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x715706c2d12dbc86f8ae36776be8901eeb6d5b1726b47e33c6ac38afd40b817e",
+    "tx": "0x11384868c95fe0853f1dfe62c10264677d4c0ff5cf7428ae40ec3ce1720023d9",
+    "status": "success"
+  },
+  {
+    "t": 1797984303842,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7ec5ab9a4af2c46c41c0fbcb32edc3681102b79b910d5a18dc844f96e146f436",
+    "tx": "0x7b6b9f26fd1ee573de853e09ab486a257acd8d5a34dd267156f0c14f0bc55030",
+    "status": "success"
+  },
+  {
+    "t": 1797986703888,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6f92e607fec0a8d86436d2bc4872096e61356898e75f4e183a659f1de3713f9a",
+    "tx": "0xa7180ecef51ade72d5a29c8a722bfee3320354fd335bc83a5e387e73635a2642",
+    "status": "success"
+  },
+  {
+    "t": 1797990303165,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x22334d0dfc4bf79ff5aa0e1c70005df7d8f17fa43af325f1dd7c6b2e1b80d567",
+    "tx": "0xe1d887757a8187224e8adc625d7470af61a50e4416762817a0cfb92e134f0cc0",
+    "status": "success"
+  },
+  {
+    "t": 1797993902807,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb89b467e41b9eb9688aa709ac5fe833862f21150cbf7d2892f07dd4028b7e088",
+    "tx": "0xe136fe9f175cd2a9eb80be85a4c7e475e48355fd78a47c38a4e1ca9440cf89b7",
+    "status": "success"
+  },
+  {
+    "t": 1797997507397,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe979fe38587661fca8feee40ee70d0e2bf1b3356506c04acfa74eda17fd10c70",
+    "tx": "0xbdc476c202db2151bab3ccbbf7a7065b85dec1f65adb8c8c4314af3d7bffb359",
+    "status": "success"
+  },
+  {
+    "t": 1798001102842,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x37b870be77abcd39f1421bae5ed672c8d28393451b06064576184e4c94eb966e",
+    "tx": "0x710e463e16051d46a6136e51682cec3a3b8b76af21467e848d5d508044759426",
+    "status": "success"
+  },
+  {
+    "t": 1798004701919,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x4c9d3d85b47f158992a713f73be853439744ac985d34fe0501c311a98bf41900",
+    "tx": "0x193328c26129c9e1a3428e658933967cfdd7b1f12727574049db1face7d08eb0",
+    "status": "success"
+  },
+  {
+    "t": 1798007162810,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xd1c4e92ac8c9aa76939ea32de42c2b131b442237e844b5810e2cb49ea1cfb4a9",
+    "tx": "0x60f7d6f7e6290f43249e7c4f8256ac2f578ee4ace0a69104a75ad2d14286f219",
+    "status": "success"
+  },
+  {
+    "t": 1798010707559,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x3b2375221f9094f40eb92f2fb904f304e1e51ddbadcb5a62d1f75ad0d2d87364",
+    "tx": "0xe173e8849ac377cda5bd93762c517deb127c50d9f50bb243a23accbb94fdbb34",
+    "status": "success"
+  },
+  {
+    "t": 1798014302883,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf67121cd666001662eed9f16afbf32118a2fffff436ba7a9d121461e02501900",
+    "tx": "0x18aaec4e2ec639fe8404a4aab5a6f2aaa829bb4e1ec1f0fddf64a3daa52000a9",
+    "status": "success"
+  },
+  {
+    "t": 1798017908167,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x97464c08c1e962567ebaf9064f36f2e208ce731ce50025b82b50fb61f11ef0aa",
+    "tx": "0x849ecc0ad75a0ed4d63eae1f14dacca149014a5374faad6e2b998f104be1f6f6",
+    "status": "success"
+  },
+  {
+    "t": 1798021503305,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x02aeb66e5d47db21fa008ab9ba1666c08e944ab857e33f54d2298506a0f7f584",
+    "tx": "0x3d0f7160100d2ae33e6584f1879f0a60cf1c8b3e41434e6a0c772879c3fadd65",
+    "status": "success"
+  },
+  {
+    "t": 1798025164065,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6eecf60bcbcd4fdac69e19414f2cd36c9c06f5e0424ec3b765a0c81813337444",
+    "tx": "0x979291e5444033b8016505493e818568feb9b715466e5bda1888639cb18651c4",
+    "status": "success"
+  },
+  {
+    "t": 1798027562211,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb4c4da4f7bfb649bcc7223dce1f8ac3e56a7f25efe37abdc6d6b35dce58834ef",
+    "tx": "0x519993fb5acc9f4f9f2406165375334463e740a70f5808d5423f01f805d61224",
+    "status": "success"
+  },
+  {
+    "t": 1798031163901,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xcdf39faa082acbf91f96058ee0538061c9ff4918cd6498f719d3fbbacfe77194",
+    "tx": "0x855c835e3ec42808fe7ace27e6110c68545950f83685f7834b032d407f405867",
+    "status": "success"
+  },
+  {
+    "t": 1798034762361,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x991f2b655599efa3f27140c380001cb2ed283a1e27631ec2f71a5787398f1460",
+    "tx": "0x14c38940ff517100047172bedfe390fe6e81deb1383c9ce2958702d332dccf54",
+    "status": "success"
+  },
+  {
+    "t": 1798038365841,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6c57f4ac7ced29baa6bb0c8c9149dd068cf34fddda3cce542a57f025cc9e1fa0",
+    "tx": "0x3bd602ae515837f0bb2603f01fdca3821ae6a35db3eb2ff523984ad8fc1398ec",
+    "status": "success"
+  },
+  {
+    "t": 1798041964725,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x3007960bd06a83ce2cf1d9ea47efa6d71f484de7680d68d10f329b7711b5ed08",
+    "tx": "0xd9e1fb3b15b5bb3bfc26cb3bafc8a093e5c0daba777eecf4ace3741374aa149e",
+    "status": "success"
+  },
+  {
+    "t": 1798045564871,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x946cd58bdb6315fff58893921e0c21be76316ac0a9c85b7fc084abec69b3bd2a",
+    "tx": "0xee8925a6973549375f22e888b9bd44996489190e79dc40dbf972ad26c0d9e677",
+    "status": "success"
+  },
+  {
+    "t": 1798047962233,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x2b5d8f0a1dbfdfa37c411429b6159fac8a1db4fbd6b1ff5243f15b8c047e97e9",
+    "tx": "0xa766558bfdaf810ae3765a975ff083ee0a1d71f018d5de7d599285570ac65faf",
+    "status": "success"
+  },
+  {
+    "t": 1798051563861,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf4b4767b1a623a6b8e3c3b30e993267c975f61792f48801feabec927baa329f0",
+    "tx": "0xdea9fa6b14664d31b0420785f2dba9b4218edb77679ea93e48a0aec23dc283e7",
+    "status": "success"
+  },
+  {
+    "t": 1798055162562,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x60c82185046ca59526b26895f8985afd5ddb53e5cabef7a9718a1af287f437a8",
+    "tx": "0x0042f9286abcf6853a580e4722ee5b25d0509ce9237015c4ae854f04661be260",
+    "status": "success"
+  },
+  {
+    "t": 1798058763773,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6b76be5f4ac4cdb1380ae0017b11b3bd1f60df64f03914477d6acbac79ddaf4b",
+    "tx": "0x0d44c989767d90c332fbaec06fa9d50202aecb8151b8cd01431eb3c495a74479",
+    "status": "success"
+  },
+  {
+    "t": 1798062362947,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x991f4906aaf564d3f6882c477f75c82322afbefbab9823b805e536a61000c13c",
+    "tx": "0xc633ae5877befe156e303c64a9dafd1dce4c4a20f0b04067f61450c1785a90e5",
+    "status": "success"
+  },
+  {
+    "t": 1798065962104,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x20006c688e600e74d25964388795ca9ccd744cc63eca0828a1280e463d2e9b1f",
+    "tx": "0x2ea06e33043a175c616a9f992ca979518e9ee8456aa4773f73ae9fe8b008510c",
+    "status": "success"
+  },
+  {
+    "t": 1798068422443,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8a9055f0e0c329a4a6bd2e7e8a57d724c02448b8b2e5a07f97a3db74537c0338",
+    "tx": "0xc54cc67ce17ab5d2b955c3534bc3d46a1027e998cba7d8fd3186c7812a2f4df9",
+    "status": "success"
+  },
+  {
+    "t": 1798072023151,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xccbe72e5ad793b2d86a2bd0b0f9b6054427b501425bf9483de86a63343ac38e3",
+    "tx": "0xe501d4aed194fdf98425a41658f653f4c5ac21bc9f161321d27f333b51a56ec4",
+    "status": "success"
+  },
+  {
+    "t": 1798079227273,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x399f1b373b5c8faff47a68af98db11009a67fb5936b4b395b98c8acf037945f7",
+    "tx": "0x247d39f347ae1b32238c85b92ce41c6aec8071280d5e5aef18d4279ab0174225",
+    "status": "success"
+  },
+  {
+    "t": 1798082822694,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb430e43a3a95c2e09609d1e59d0c713564202219e074ec93b014dad860c289b1",
+    "tx": "0x2b71603e0c2265670072e95fd01bac9319de55f6366624be9178634413f607ad",
+    "status": "success"
+  },
+  {
+    "t": 1798086426720,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x22bbd63dc511eef56cafec69e7526e34843777d2771f8b2d07cd27e2f1f88dc1",
+    "tx": "0xdd28fe9c11185280d7e829122d1ec048bbb4f035b04ecb5993c54b3bd0cc859f",
+    "status": "success"
+  },
+  {
+    "t": 1798088886653,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xde111804fc4256cfee220839c6ed1356bab80eb67b451a0ad8084ef736b99495",
+    "tx": "0x47eb36a033a5cfa6e2fdb997271cc618c54cfa3bd6165ccab47523b18a0b2b6e",
+    "status": "success"
+  },
+  {
+    "t": 1798092426510,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa6a75eb6551e83acc33cfc4420db6e6c530d38394f9fc014e1ec413720a7fab0",
+    "tx": "0xfeffa5857847c35c82393c4e256622b1d538c25616ad7aff958f7c1683e747af",
+    "status": "success"
+  },
+  {
+    "t": 1798096082346,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x686e2aca382a52ba03bf1f4e9bebe32a6be98a792246ce97ef9a66f743d88eb9",
+    "tx": "0x304acd894d6dcd186dcb42c772befea03114ea953931f920ab11f733fe0d118b",
+    "status": "success"
+  },
+  {
+    "t": 1798099686418,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa0f17e0ea513d82d09c5e9fdf913c52bd5add97c9b1713efe23fd4b9dd11bdb1",
+    "tx": "0x3577e007ade2a8ce7b27e5c6806b73a31617807cbd4f429cc1627574cbdc6682",
+    "status": "success"
+  },
+  {
+    "t": 1798103221852,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x28b2fb34f21fb5240279053be123cac99515b7398fa8dddd40a76d9afb124339",
+    "tx": "0x496d8dbbe1cf74810d9f52e8930bc3267af4ad0348d0b3aef18e5d1ae72ebb4e",
+    "status": "success"
+  },
+  {
+    "t": 1798106822928,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x52f5392ce39a101b36e0b616e040fb7a3a80a82672f37afbd3139bd7edee124f",
+    "tx": "0x4efe55611454fb5d6b54520440aadc7b5a92aaa1f76b1855d2136e2603d7a7b9",
+    "status": "success"
+  },
+  {
+    "t": 1798109285364,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x440d7a094145a0ab7cbe20be86278833e8b0e8bdd758f6fe3707bd0195ab70f2",
+    "tx": "0xecf6cffe81cd059f677ee881f0639a77c38585b56cec0d9275b0cb74836fcf2a",
+    "status": "success"
+  },
+  {
+    "t": 1798112885262,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x64649b44e2a308934abca6b76bee2f13399fe2a9511ee70734bbb592362043bb",
+    "tx": "0x9b267fab60f1afb8c0507de5d15335ccd8a77ec31bb487b81bf620c83aa1151b",
+    "status": "success"
+  },
+  {
+    "t": 1798116485669,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb3cda4739d6135993498e79d6bd7243761f9511a2b28ad1501a4eee330cd8a75",
+    "tx": "0xc856cd41b9af5ab6e1fbaaa7e57b1f53f24a78eaeafa8ec15402d2f868a9e209",
+    "status": "success"
+  },
+  {
+    "t": 1798120085555,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x3f050a09e439df2bfe9876ecb00cb11d412e5f3929dc16462c9bf2f0c8e4ceb8",
+    "tx": "0xfe0fbfcedd15129c35ec65ab36fe9b6b7f378a68510e980ca3f51e777e40dbc1",
+    "status": "success"
+  },
+  {
+    "t": 1798123684754,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8d9bec7b461948fe02f7ce5e76ba2de03bd9dd19c3c9b6275143c5dbcd9d2da0",
+    "tx": "0x4b1b5a24eb6d322993228191ee86606fd71a03d85fa0b4a0c01cd174b1606375",
+    "status": "success"
+  },
+  {
+    "t": 1798127282055,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe80eb14816827f1ef61bd4b0247049fcfb7365ec72cc00a337d892c6656246e9",
+    "tx": "0x813d6445623666727e7466ca24a2ea4c2b32f95d4aa08d3a015ea7279a291435",
+    "status": "success"
+  },
+  {
+    "t": 1798129681927,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x3607e1ed60771be89d049c992dddcfa832de5c43fe8828612bf2fe625e2d24f0",
+    "tx": "0xa792150527a3cc005afcfa8ca712c6d53a84801e94c5f435c0d5642003679bc0",
+    "status": "success"
+  },
+  {
+    "t": 1798133282704,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8256f84f84918e923e871ada57d3a776ac86889cde9fb226d87fb437ece87fdd",
+    "tx": "0xe3044e0a82ac98e8ebc0d2f2de29c74cce0cbd30366da731e20a95f6d93bc3cd",
+    "status": "success"
+  },
+  {
+    "t": 1798136884624,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb73f523bb61d656bbbe7cc001b77ce8c98cef6a8bbbdc846ceab200719014bec",
+    "tx": "0x01449e7bcb70e50ba12b871b7ad9499cf46226b010b517e5e19ee4f43e6cb266",
+    "status": "success"
+  },
+  {
+    "t": 1798140483426,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xfc83715c1d8fd0c33e212d7e791f938f136883ea38d555d60defbe4e7c2f3926",
+    "tx": "0x3fb79d322c35230d817fa08eeae16a1c6a5fdb00bcf4a06493febb3fc0f5b5d8",
+    "status": "success"
+  },
+  {
+    "t": 1798144085846,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf389055e54a70d15e6cf7334558b09b20eee79e6627ea5538ed0168ef2dbbcc9",
+    "tx": "0x4d0698c0eb3052642ad359ce8ee7ad5543d15ae0d959efac8c1ca134ee6a1090",
+    "status": "success"
+  },
+  {
+    "t": 1798147685688,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x9545ff6fee431bf4bc2e77bef972bff87cbd190bba5e6e5c345a3bde7bcdbace",
+    "tx": "0xac482569f2bf2e1715c5505c6397bb3f88e5f994b2f57ecfd427adbfd7541063",
+    "status": "success"
+  },
+  {
+    "t": 1798150141740,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x5ff4847e0dfc7f6fc1ed66afeb26102d9cf4b53644c13eafe7b1ef89e9c4ca01",
+    "tx": "0x21242bada96c268fdeee26f76223aedcc9ab70ad0703e12b556af95058e05bd6",
+    "status": "success"
+  },
+  {
+    "t": 1798153747381,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb21c8c3ca8a392fceac30d50668b4f800c8b737cfa24dc4c2f582ef0ccddacf2",
+    "tx": "0x436223c0b94fbbe92365a6ed56eaccef1b8e61bdef5514dbe0fa284b0ef17c3e",
+    "status": "success"
+  },
+  {
+    "t": 1798157343406,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x139755ea1ce86bb1845dd0695894616bc0336b404457b2bf489338a841faad0d",
+    "tx": "0xd8031dd6a349998d219ffbaf12d96330d8ff1caa8f4c5992e838d5553d8f8906",
+    "status": "success"
+  },
+  {
+    "t": 1798160943837,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xcf8e4b6075dbf322d4a411c152b76384de9ef9beb07cb217dc5f6fac21a4626d",
+    "tx": "0x37cf385c141ef468ee80572f4d21e569ce2b1e170b9622eb728e3f7d960c1862",
+    "status": "success"
+  },
+  {
+    "t": 1798164547398,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x4d7df75119b598daf08390000a0a28c54b7b1f494776f71268c29a7f9700e8f6",
+    "tx": "0xc4f7570259e9658e05702de75d6d6010369b0e7d51adc3565fa321e3ac783081",
+    "status": "success"
+  },
+  {
+    "t": 1798168146045,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf8a0fa576081f4b939178185a983af717d5ea2786598b3616a34eec02cb3e327",
+    "tx": "0xc3c6de4efdc21f9f2f6623d0ecaeeeebebc7c016adceec32419d9460c36311d8",
+    "status": "success"
+  },
+  {
+    "t": 1798170542560,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x15af9af7c46f12d6c73a58042ddc7cb6ac00167e68024e3554b8f1ac8fcf8272",
+    "tx": "0xc616c6dc55a51d8cc56b944082f8f26c24eef5755541e7b2c5bf3bf5ebda7ab3",
+    "status": "success"
+  },
+  {
+    "t": 1798174143936,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x41179bfdbb013134aace746b505f1d09842d324747928608837c739677eb54cc",
+    "tx": "0x979b6b2e5e967359d3c3247e02bf9576e418c8e7a75bed3898c5ef836834f558",
+    "status": "success"
+  },
+  {
+    "t": 1798177743760,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x82102ad7fd6117d35e220d4e60b3dd5febc89482f6e06c3091c70edc327c4a42",
+    "tx": "0x59a863babecbbd2b511ef0065ba6bc556e45945cf911fc345c6381ec263d678c",
+    "status": "success"
+  },
+  {
+    "t": 1798181342281,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xfa27625b5367ec1ef98f658a46ae1c25247801c1f94d3459b7ca6045a654f644",
+    "tx": "0xff3e31f8e2d67736f7ffc8888c3fe9f90cbf3dccb22f34a476341d03b3ded0cd",
+    "status": "success"
+  },
+  {
+    "t": 1798184942264,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf6927cd7b7f0daa9099083691f3276098ff72545e736adde9f1128058a707c0d",
+    "tx": "0xc87ce0f104dd61175d10825b5709434929c488eb2c3e10aaf8064b2a359de368",
+    "status": "success"
+  },
+  {
+    "t": 1798188541672,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x48045583c23e219437bed53ff9297502a19c21b03e78215e98abbb30d8533659",
+    "tx": "0xe813084a73b0f27a19b29b2b4463210bb23c3a5b38326e7704a5121614d7d5e2",
+    "status": "success"
+  },
+  {
+    "t": 1798191004080,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xa59f7e3a6d7e24f1b10b24e7ff02af51ebd599494b3f0393256662f31dc15f5d",
+    "tx": "0xf878f0b24281ca3f4f0626f1445c9e758a97f4d0be468f2198386735ddb7c122",
+    "status": "success"
+  },
+  {
+    "t": 1798194601904,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf10493dd31a36603a218b1c4008dc4e55d0cbf8aeebfc727ee0b5e47ec1e1c7f",
+    "tx": "0xf7a1b650b7813f75401ea8bb1d4fe10d994fff688902ddb0a60c4c931376aeab",
+    "status": "success"
+  },
+  {
+    "t": 1798198203827,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6b893b0701328b73f5bcfe6b404fbc1e2f2055aaf019443dae41f37fd5265d14",
+    "tx": "0x3fe80ef7ba43b91e5d0cbea65669924ffd839f83de7c966177fceffc8554a45b",
+    "status": "success"
+  },
+  {
+    "t": 1798201803031,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf5c90f126db7f56f9998e90388cacc0067d927e5feb0fdd7c7ee595265058c08",
+    "tx": "0x5631c143278e3487c5195eb040c366cf304c1371859e9ee01fb862abe4c7c0a1",
+    "status": "success"
+  },
+  {
+    "t": 1798205405470,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x1811cedf6ee77bc562b83944ffb09471dab3d5388df67a101d8829ad9ebaf125",
+    "tx": "0x56bfc5110e678dbe610cef5766c42f5a50610e7e55c08af5cec746efd011d3fd",
+    "status": "success"
+  },
+  {
+    "t": 1798209001791,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x4c142afdfd4840117cffd2c160310f0b142a9d078d5f930032f4beac30c582ca",
+    "tx": "0xab33a4e47621e7a6033f27c428a1ac9d6918cdb4cd278b6d9edb7f7e3d12d215",
+    "status": "success"
+  },
+  {
+    "t": 1798211406335,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x357ef08264e13c77abf219b23cf367d4d054a5ee7471f215b30c0e36de0b28a9",
+    "tx": "0x9e835dbb9ed4606ac9878cf22b3029be9b85363f5ce133bf57aa782919e11493",
+    "status": "success"
+  },
+  {
+    "t": 1798215006322,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb908974fb1670157bc1dfb6faf1977c0cde3a8d58cffe5c82f862a3a8234ed0d",
+    "tx": "0x0834f86939b961582429b8221911a13f40830955cfc79f44c02bfce0d116d162",
+    "status": "success"
+  },
+  {
+    "t": 1798218605582,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x6411767d2e4cf728426fba12ad17ddcc8bf9c445a4af21e9bb9341a28f11453f",
+    "tx": "0xa56a4026e376016a12c115c75bd39b92963fba23d0a20680ba510c07c0f2051b",
+    "status": "success"
+  },
+  {
+    "t": 1798222201672,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xbc64d2cd4aea64a8a35ec20a0ae57e7b58c004f027e15145b78e3b224bf32f26",
+    "tx": "0x0d62a30806344f79bb976fb6f57cfdbdbb294a76f13449f3dbe1d64cb5bf7f75",
+    "status": "success"
+  },
+  {
+    "t": 1798225805104,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x58cde5f3c6e32ab31d0bdcb6b6fe22beec22616cbef389c054fa2d5304dd6bed",
+    "tx": "0x228aad623eb596e0a3600d3e8345e0543ab182cda7323eeb54d54ae220569f91",
+    "status": "success"
+  },
+  {
+    "t": 1798229405216,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb301c4485de6480264ef8a6e30f9e576c000fa6678da421d45ac3f2428163fde",
+    "tx": "0x251be0685ac61612673ebfe68f91df10657cab3d46e9dc523acaf560f6c6d5bc",
+    "status": "success"
+  },
+  {
+    "t": 1798231862096,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe8ebf4fa2f7050a24c87d400f0095db78e34197be81e441bddca041ee9d9e58b",
+    "tx": "0xdcea4a554800b41add1d77e7f48c3525fdf216b1c7a5a19a6c5ac3d1debb4f48",
+    "status": "success"
+  },
+  {
+    "t": 1798235461664,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x7b3c9b1c4bcf1d7e07a062896ba7d2c072861b44fb2928e15b9a14addc816b9d",
+    "tx": "0x9175a1805a39c4bcad08156703b228926f8ec84e8a2f959c1abfb0609ef4ce48",
+    "status": "success"
+  },
+  {
+    "t": 1798239063597,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xaa16a69080b62909ef4068156f08fdce4c51fff31a333fbf64aaaedeced95e3f",
+    "tx": "0x6d1aadddc04c27dd0c3f424c2dbb96cafda7e823b5c5702a668514aa9a7b1352",
+    "status": "success"
+  },
+  {
+    "t": 1798242601933,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x8c30d99cf2dc3a21e6b4b83032a94c5a2fe1cba7e0aa7e0be782688f77d8fce0",
+    "tx": "0xe2ef72c551e40c15bde112d89de476a2599137c94a7ceaec66275c1233e0705e",
+    "status": "success"
+  },
+  {
+    "t": 1798246263407,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xfdd3f1585aced5e882f051dad61a390928de234513b2da4d80d6fd002d5dd983",
+    "tx": "0x52981a3b6cb28deeb49d62082a010f411820758ed6830594de23cb2cf3c8ac86",
+    "status": "success"
+  },
+  {
+    "t": 1798249863604,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe5c2f6241f637729d1b82f11ce326989e1b54156738a08a1452f83ea74e075be",
+    "tx": "0x79a53c997e21fd4e3ed3662f6b1fd00ad6cf8ffc0b54e9eb5fc5f0bf4e7eabc2",
+    "status": "success"
+  },
+  {
+    "t": 1798252266012,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x461542fa7f6b2ec082dc007d7967a340926cb8454f1f63df65465d6bb5e09a6e",
+    "tx": "0xd5dd0ea7ba3e11763a2fc329b8ea8358cee68b39beb156fb179429ccdb441b59",
+    "status": "success"
+  },
+  {
+    "t": 1798255866467,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x20baa62249346c3363fea8086362bd57d1aea072e8f1aea5c40f73b47668ce0e",
+    "tx": "0xcc07fe706751b08e08e5355d5e9e4257572cc908d2b68434fa2017739153c642",
+    "status": "success"
+  },
+  {
+    "t": 1798259466010,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xf235463a4b1809d06d5d16b1b7dd6864f1e128d0e63d421ffbf0f14f7b342262",
+    "tx": "0xdb4ee826acda8c8c328f28a280dbbfdb7664ed906c4b1f13267b9dbde5f2befb",
+    "status": "success"
+  },
+  {
+    "t": 1798263065974,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x24674239157c4022a04b5edb3de47c971b866431ff9a6452344e543f7a3c45e7",
+    "tx": "0xecacca5b931b2a435588fda985787c6e427964b5277fc7fa2d433a1cff67d47d",
+    "status": "success"
+  },
+  {
+    "t": 1798266666909,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x459223cd61d296a73da8559a4e3ccf605aa50b9c5d595ad55fd685d7a187ecaf",
+    "tx": "0xd20a7428adeabf86fb9719b4b059b852e1a5efdd2309294a2a9a4b7bb38a9bb5",
+    "status": "success"
+  },
+  {
+    "t": 1798270266147,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x018a28f8ff6fb4909e13d7e1329b4f3dcb73d624e06e179a41f8a1eff1b18509",
+    "tx": "0x67c9a4730d45515c0ff1cf68b9d338f3179f39ced91cb9360d27091d78af1785",
+    "status": "success"
+  },
+  {
+    "t": 1798272663996,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x4416f5236bd6645070eaf4e023589ea9a226e79b59100ae0045f497443cbfe5d",
+    "tx": "0xf77c88b406dfc51b0d7bf7c2b7503630031e0408d53dc78fae89150778cd594f",
+    "status": "success"
+  },
+  {
+    "t": 1798276265891,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe566b248921d8d7e3d851075ea7435bf7cb95502636c701f92d81b57b9774e2e",
+    "tx": "0xad0e41e3db5edd9293db37d554e9d4139d527453a382810ffa0ed35e7da61490",
+    "status": "success"
+  },
+  {
+    "t": 1798279863379,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x638bff95ac3a0e039f9074bea999e71a350f017f2fdf946b3f144dd74e3a4431",
+    "tx": "0x8717902c266b479b0ed1b6a2f1b49c25763cd10b0a2d54d638039b739ab7f55e",
+    "status": "success"
+  },
+  {
+    "t": 1798283463942,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xe26bca80c39b210a3ba8958f6d3fd78df2df42dc772aea1ef60a055a77520b3e",
+    "tx": "0x3a0d9334fc964fbebc28beb3ff4759c93ef57d3fad907f585c26e6a0a21cce0c",
+    "status": "success"
+  },
+  {
+    "t": 1798287063683,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0x1b97542ff7d97fc159fc9145d95c08eb10b9a2814ec2992a7cbf283c9acabaa0",
+    "tx": "0xb133f252c7b0a27eaa9e7c341d5006987dba559345bfefc5da79e3bed603b61f",
+    "status": "success"
+  },
+  {
+    "t": 1798290664289,
+    "deployedValue": 1017.8385,
+    "paperReturn": 1.0356769458044075,
+    "snapshotHash": "0xb7381f24bc9dcc0e534466e2667109ec915a72a0e8e5a5a05cf8502d18ab69a4",
+    "tx": "0x229da27e916d60dcfc18adf27aa9d1b13e3fecd2ba04583ad9f9ec2c1e14cf0b",
+    "status": "success"
+  }
+]
